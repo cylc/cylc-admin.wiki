@@ -1,7 +1,7 @@
 **Info by and for developers**
 
 The following assumes standard relative location of Cylc component repositories:
-```
+```bash
 ~/cylc/
 ~/cylc/cylc-flow
 ~/cylc/cylc-uiserver
@@ -20,7 +20,7 @@ cylc-uiserver --port=50625 -s $HOME/cylc/cylc-uiserver/../cylc-ui/dist
 ```
 
 # bulk memory profiling with memory_profiler
-```
+```bash
 pip install memory_profiler
 pip install matplotlib
 # run the process to be profiled:
