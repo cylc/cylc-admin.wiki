@@ -16,7 +16,7 @@ The following assumes standard relative location of Cylc component repositories:
 
 It may be helpful to start the UIS without JupyterHub:
 ```
-cylc-uiserver --port=50625 -s $HOME/cylc/cylc-uiserver/../cylc-ui/dist
+cylc-uiserver --port=50625 -s $HOME/cylc/cylc-ui/dist
 ```
 
 # bulk memory profiling with memory_profiler
@@ -24,7 +24,7 @@ cylc-uiserver --port=50625 -s $HOME/cylc/cylc-uiserver/../cylc-ui/dist
 pip install memory_profiler
 pip install matplotlib
 # run the process to be profiled:
-mprof run cylc-uiserver --port=50625 -s $HOME/cylc/cylc-uiserver/../cylc-ui/dist
+mprof run cylc-uiserver --port=50625 -s $HOME/cylc/cylc-ui/dist
 # after the process is stopped or killed, generate the profile plot:
 mprof plot --output memory-profile.png
 # and view it:
