@@ -30,3 +30,15 @@ mprof plot --output memory-profile.png
 # and view it:
 eog memory-profile.png
 ```
+
+For every time you run the process with the profiler, it will create a file
+with a name similar to `mprofile_20200511072829.dat` in the working directory
+of the process.
+
+If you it as above from `~/cylc-uiserver`, then your profile data file should
+be in `~/cylc-uiserver`. But if you modify your `jupyterhub_config.py` to
+launch the UI Server pre-pending `['mprof', 'run]` to your launch settings,
+the profiler data file may be generated elsewhere, like `~/` for instance.
+
+You need to execute the plot command from the same directory you have your
+data file. If you have multiple data files, then the newest one will be used.
