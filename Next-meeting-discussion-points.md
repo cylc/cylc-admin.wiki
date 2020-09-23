@@ -1,0 +1,3 @@
+- Drop the non delta-driven "POC" cytoscape graph view already?
+   - (and replace with a trivial toy view, just so we retain multiple views)
+- Intelligent platform and host selection fallback https://github.com/cylc/cylc-flow/issues/3827
