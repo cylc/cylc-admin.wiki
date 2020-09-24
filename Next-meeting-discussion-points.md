@@ -4,3 +4,6 @@
    - (and replace with a trivial toy view, just so we retain multiple views)
 - Intelligent platform and host selection fallback https://github.com/cylc/cylc-flow/issues/3827
 - Mutations integration: figure out implementation pathway
+
+Admin:
+- Thanks to TP for setting up all the meeting dates - should we share it around a bit now?
