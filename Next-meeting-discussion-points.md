@@ -4,7 +4,7 @@
    - (and replace with a trivial toy view, just so we retain multiple views)
 - Intelligent platform and host selection fallback https://github.com/cylc/cylc-flow/issues/3827
 - JupyterLabs integration
-- decide on sgaist's PR https://github.com/cylc/cylc-flow/pull/3467 
+- decide on sgaist's PR https://github.com/cylc/cylc-flow/pull/3467 (pre-commit hook and flake8)
 - (OS to describe mutations integration progress)
 
 Admin:
