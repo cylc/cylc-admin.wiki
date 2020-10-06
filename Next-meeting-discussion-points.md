@@ -17,7 +17,7 @@
   - (remove current "non-compliant" graph view - agreed to remove; toy view maybe not)
   - (UI display of xtriggers and queues - see the cylc-ui issue)
   - (restore "ssh messaging")
-  - (cylc review: see JupyterLabs integration below)
+  - `cylc review` fallback? (also see JupyterLabs integration below)
   - TIMELINE: Dec if possible; Jan more realistic
   
 - Drop the non delta-driven "POC" cytoscape graph view already?
