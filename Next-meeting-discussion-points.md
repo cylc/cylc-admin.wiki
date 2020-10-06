@@ -8,6 +8,11 @@
 - Hacktoberfest labels
 - General UI status update from BK
 - Back-end n-window update from DS
+   - terminology?  I suggest:
+     - "n-edge window"
+     - "n-0 window" == "active tasks"
+     - ("n-max", if we have it, == max number of edges out from n-0)
+     - "full cycle point window" == what it says
 - (mutations integration update from OS)
 
 Admin:
