@@ -5,8 +5,10 @@
 - Intelligent platform and host selection fallback https://github.com/cylc/cylc-flow/issues/3827
 - JupyterLabs integration
 - decide on sgaist's PR https://github.com/cylc/cylc-flow/pull/3467 (pre-commit hook and flake8)
-- (OS to describe mutations integration progress)
 - Hacktoberfest labels
+- General UI status update from BK
+- Back-end n-window update from DS
+- (mutations integration update from OS)
 
 Admin:
 - Thanks to TP for setting up all the meeting dates - should we share it around a bit now?
