@@ -1,5 +1,21 @@
-- Re-evaluate how close we are to the beta release MVP
-  - and refocus and prioritize remaining steps to get there
+- Re-evaluate how close we are to the **beta release MVP**. Still TODO (parentheses: essential for 8.0):
+  - integrated mutations
+  - n-edge window (n=1 scheduler, n=N UIS via DB)
+  - start stopped flows from UI
+  - cross-user functionality
+  - authorization
+  - more `rose suite-run` migration: `rose-suite.conf` plugin...
+  - new `cylc run` and run-dir semantics (run1, run2 ,...)
+  - (authorization)
+  - delta-driven `cylc tui` (and back-end subscriptions)
+  - (SoD follow-ups)
+  - (documentation)
+  - finish implementing task status rationalization (including the retry-as-xtrigger PR)
+  - (remove current "non-compliant" graph view)
+  - (UI display of xtriggers etc.)
+  - (restore "ssh messaging")
+  - (new graph view)
+  
 - Drop the non delta-driven "POC" cytoscape graph view already?
    - (and replace with a trivial toy view, just so we retain multiple views)
 - Intelligent platform and host selection fallback https://github.com/cylc/cylc-flow/issues/3827
