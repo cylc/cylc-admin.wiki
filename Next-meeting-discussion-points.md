@@ -5,6 +5,7 @@
   - cross-user functionality
   - authorization
   - more `rose suite-run` migration: `rose-suite.conf` plugin...
+  - more config changes?
   - new `cylc run` and run-dir semantics (run1, run2 ,...)
   - (authorization)
   - delta-driven `cylc tui` (and back-end subscriptions)
