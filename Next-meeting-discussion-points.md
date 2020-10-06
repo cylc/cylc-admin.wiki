@@ -1,21 +1,24 @@
-- Re-evaluate how close we are to the **beta release MVP**. Still TODO (parentheses: essential for 8.0):
+- Re-evaluate how close we are to the **beta release MVP**. Still TODO (parentheses: essential for 8.0 but maybe for beta):
   - integrated mutations
   - n-edge window (n=1 scheduler, n=N UIS via DB)
-  - start stopped flows from UI
-  - cross-user functionality
-  - authorization
-  - more `rose suite-run` migration: `rose-suite.conf` plugin...
-  - more config changes?
-  - new `cylc run` and run-dir semantics (run1, run2 ,...)
-  - (authorization)
-  - delta-driven `cylc tui` (and back-end subscriptions)
-  - (SoD follow-ups)
+  - (start stopped flows from UI) (but pretty easy)
+  - (fine-grained authorization + cross-user functionality - e.g. for shared oper accounts)
+  - more `rose suite-run` migration:
+     - `rose-suite.conf` plugin
+     - `cylc install` flow source to run directory
+        - new `cylc run` and run-dir semantics (run1, run2 ,...) (not too much work, but lots to discuss and agree on)
+     - symlink dirs (MH working on now)
+  - more config changes
+     - lots of minor stuff to come (we will knock this off for beta)
+  - (delta-driven `cylc tui` - and back-end GraphQL subscriptions)
+  - SoD follow-ups (not all essential - need to check)
   - (documentation)
   - finish implementing task status rationalization (including the retry-as-xtrigger PR)
-  - (remove current "non-compliant" graph view)
-  - (UI display of xtriggers etc.)
+  - (remove current "non-compliant" graph view - agreed to remove; toy view maybe not)
+  - (UI display of xtriggers and queues - see the cylc-ui issue)
   - (restore "ssh messaging")
-  - (new graph view)
+  - (cylc review: see JupyterLabs integration below)
+  - TIMELINE: Dec if possible; Jan more realistic
   
 - Drop the non delta-driven "POC" cytoscape graph view already?
    - (and replace with a trivial toy view, just so we retain multiple views)
