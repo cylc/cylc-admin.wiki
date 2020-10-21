@@ -1,2 +1,3 @@
 - [CodeTriage](https://www.codetriage.com/what)? 
 - Update project timelines
+- Latest thoughts on JupyterLab (BK took a closer look).
