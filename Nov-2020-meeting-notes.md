@@ -1,6 +1,9 @@
 - [CodeTriage](https://www.codetriage.com/what)? 
 - Delivery dates: beta-0 Jan 2021 at best; 8.0 late Q2 2021?
 - Latest thoughts on JupyterLab (BK took a closer look)
+  - extensive refactoring of the UI required
+  - not feasible before 8.0? (certainly not beta-0)
+  - for 8.0 MVP we can get away without editing via the UI (and read-only text display is easy)
 - Thoughts on n-distance windows - DS
 - Thoughts on event-driven datastore updates - DS, HO, all
   - what about global limiting mechanisms?
