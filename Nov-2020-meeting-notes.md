@@ -1,3 +1,11 @@
 - [CodeTriage](https://www.codetriage.com/what)? 
-- Update project timelines
-- Latest thoughts on JupyterLab (BK took a closer look).
+- Delivery dates: beta-0 Jan 2021 at best; 8.0 late Q2 2021?
+- Latest thoughts on JupyterLab (BK took a closer look)
+- Thoughts on n-distance windows - DS
+- Thoughts on event-driven datastore updates - DS, HO, all
+  - what about global limiting mechanisms?
+  - batching to avoid too much chatter, e.g. on family completion?
+- Where are we at with the UI? - DS, OS
+- Thoughts on runahead, queue, and task pool limiting, post SoD - HO
+- rose suite-run migration progress - UK team
+- anything else?
