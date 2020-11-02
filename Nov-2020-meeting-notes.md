@@ -1,5 +1,6 @@
 - [CodeTriage](https://www.codetriage.com/what)? 
 - Delivery dates: beta-0 Jan 2021 at best; 8.0 late Q2 2021?
+- PRs - they're getting out of control :confounded: 
 - Latest thoughts on JupyterLab (BK took a closer look)
   - extensive refactoring of the UI required
   - not feasible before 8.0? (certainly not beta-0)
