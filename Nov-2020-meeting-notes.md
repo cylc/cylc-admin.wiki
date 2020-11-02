@@ -9,6 +9,8 @@
   - what about global limiting mechanisms?
   - batching to avoid too much chatter, e.g. on family completion?
 - Where are we at with the UI? - DS, OS
-- Thoughts on runahead, queue, and task pool limiting, post SoD - HO
+- SoD follow-up issues and thoughts - HO
+  - we now have spawn-on-ready rather than the original spawn-on-outputs
+  - runahead, queue, and task pool limiting
 - rose suite-run migration progress - UK team
 - anything else?
