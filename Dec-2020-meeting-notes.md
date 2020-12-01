@@ -14,7 +14,7 @@ Datastore
 - event driven updates progress?
 
 Scheduler
-- SoD follow-ups still TBD
+- SoD follow-ups still TBD https://github.com/cylc/cylc-flow/labels/sod-follow-up
 - (cylc wrapper merged)
 - (slurm hetero jobs)
 - (cylc-run artifact upload for functional tests)
