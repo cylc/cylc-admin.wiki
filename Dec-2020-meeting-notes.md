@@ -48,14 +48,14 @@ Flow
    - [DS] Data store, event driven updates / remaining work / stabilisation
 
 UIS
-    - Flow start service
-    - Flow install service? (8.1.0?)
-    - Basic offline data (stopped workflows, log files)
-    - n-distance windowing; historical tasks
-    - Authorisation
-    - CLI authentication
-    - Automatically start UI Servers when the URL is visited (circa authorisation)
-    - Multi-user functionality (mostly investigation and configuration work)
+   - Flow start service
+   - Flow install service? (8.1.0?)
+   - Basic offline data (stopped workflows, log files)
+   - n-distance windowing; historical tasks
+   - Authorisation
+   - CLI authentication
+   - Automatically start UI Servers when the URL is visited (circa authorisation)
+   - Multi-user functionality (mostly investigation and configuration work)
 
 UI
    - Static graph viz - https://github.com/cylc/cylc-ui/issues/82
