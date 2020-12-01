@@ -20,6 +20,7 @@ Config Changes progress?
 
 `rose suite-run` migration progress? 
 - (`cylc install` etc.)
+- rsync in the subprocess pool
 
 ----
 
