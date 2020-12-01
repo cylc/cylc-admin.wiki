@@ -2,16 +2,27 @@ cylc-7.8.7/7.9.2 release
 - [7.8.x closed](https://github.com/cylc/cylc-flow/milestone/82?closed=1)
 - [7.8.x open](https://github.com/cylc/cylc-flow/milestone/82)
 - what are the critical issues; who will make the release; when (this week?)
+*DB write issues - needs review and merge*
+*HO to do the release*
 
 Web UI
 - tree view mutations nearly done?
+  (BK removed the need to wrap every component, now have universal menu!)
 - other ongoing issues?
+  (Tree for gscan necessary for cylc install)
+- (gscan "landing page" - not high priority)
 
 UIS
 - How best to add mutations for UIS services (e.g. suite start).
-
+  - clean, install, run, from gscan
+  - add to schema and have the resolver at UIS
+    (parts of the schema can be imported as needed)
+  - OS to post an issue
+ 
 Datastore
 - event driven updates progress?
+  - OS: in future the datastore should be the source of all truth (and events) Cylc 9?
+  - DS: new updates in next few days, then ready for review
 
 Scheduler
 - SoD follow-ups still TBD https://github.com/cylc/cylc-flow/labels/sod-follow-up
@@ -20,12 +31,18 @@ Scheduler
 - (cylc-run artifact upload for functional tests)
 - Consider parsing template vars from the CLI via `literal_eval` to allow other types.
   - `-s FOO=bar` would become `-s FOO="bar"`.
+  - (from Tomek; template vars in rose-suite.conf; cylc CLI overrides but all strings)
+  - (CLI opt "-s" possible to for string assumption)
+  - (short change - one or two lines: OS)
 
 Config Changes progress?
+ - all done but for two minor blocked issues
 
 `rose suite-run` migration progress? 
-- (`cylc install` etc.)
+- (`cylc install` well on the way for Jan/Feb)
 - rsync in the subprocess pool
+- MH: going fine, still in progress
+- "rose suite.conf" proposal in Cylc (last remaining bit of the puzzle)
 
 ----
 
@@ -56,6 +73,7 @@ Flow
 
 UIS
    - Flow start service
+   - Log file serve
    - Flow install service? (8.1.0?)
    - Basic offline data (stopped workflows, log files)
    - n-distance windowing; historical tasks
@@ -89,22 +107,23 @@ TODO Cylc 8.0b0 (late Jan?)
 UI
 - tree view
 - integrated mutations
-- gscan with filtering and tree
-- cylc review fallback
+- gscan with filtering and tree (tree needed for cylc install)
 
 
 UIS
-- authorization (owner-only or fine-grained?)
-- (n>1 window 8.0?)
+- n=1 fixed window  (but consider n>1 perhaps ghost nodes, depending on)
 - started stopped flows
 
 FLOW
 - rose suite-run migration, including install and new run semantics (CLI and dir structure)
-- delta-driven TUI (probably not b0?)
-- complete task state rationalization 
-- restore ssh messaging (8.0?)
+- delta-driven TUI: add a warning about big workflows (graphql subs at flow for deltas, is substantial work)
+- complete task state rationalization (queues: leave as is and explain queues invisible to the UI at the moment)
+- restore ssh messaging (8.0?) - just reimplement the old solution - but don't delay the beta.
 - all config changes done
 
 DOCS
 - how much/little can we get away with for b0?
+  - doc Issue for essential b0 docs (minimal) (b0 users should be advanced users)
+
+Next meeting mid-Jan. 11th as first cut?
 
