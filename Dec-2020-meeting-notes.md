@@ -18,6 +18,8 @@ Scheduler
 - (cylc wrapper merged)
 - (slurm hetero jobs)
 - (cylc-run artifact upload for functional tests)
+- Consider parsing template vars from the CLI via `literal_eval` to allow other types.
+  - `-s FOO=bar` would become `-s FOO="bar"`.
 
 Config Changes progress?
 
