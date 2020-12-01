@@ -37,6 +37,7 @@ Flow
    - cylc review resurrection
    - Misc schema additions - https://github.com/cylc/cylc-flow/issues/3921
    - [MH] cylc install - https://github.com/cylc/cylc-flow/issues/3889, https://github.com/cylc/cylc-flow/issues/3890
+   - New cylc run semantics, and run-dir structure (via cylc install)
    - [TP] rose-suite.conf plugin - https://github.com/cylc/cylc-flow/issues/3819
    - [RD?] cylc clean - https://github.com/cylc/cylc-flow/issues/3887
    - CLI auto-completion / universal ID - https://github.com/cylc/cylc-flow/issues/3592
@@ -51,6 +52,7 @@ Flow
    - [blocked] Support TCP via SSH comms - https://github.com/cylc/cylc-flow/issues/3327
    - Convert queues and is_held to xTriggers
    - [DS] Data store, event driven updates / remaining work / stabilisation
+   - Finish task state rationalization (also in the UI)
 
 UIS
    - Flow start service
