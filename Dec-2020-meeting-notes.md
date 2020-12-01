@@ -7,6 +7,9 @@ Web UI
 - tree view mutations nearly done?
 - other ongoing issues?
 
+UIS
+- How best to add mutations for UIS services (e.g. suite start).
+
 Datastore
 - event driven updates progress?
 
