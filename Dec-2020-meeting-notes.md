@@ -82,6 +82,8 @@ Docs
    - User guide changes
    - Migration guide
 
+--------
+
 TODO Cylc 8.0b0 (late Jan?)
 
 UI
