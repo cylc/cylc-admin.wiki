@@ -77,7 +77,7 @@ UI
    - Install workflows? (see UIS entry)
 
 Docs
-    - Terminology changes
-    - Tutorial changes
-    - User guide changes
-    - Migration guide
+   - Terminology changes
+   - Tutorial changes
+   - User guide changes
+   - Migration guide
