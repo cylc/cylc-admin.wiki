@@ -105,20 +105,26 @@ Docs
 TODO Cylc 8.0b0 (late Jan?)
 
 UI
-- tree view
-- integrated mutations
+- tree view w/ integrated mutations, filtering etc.
+  - *(almost done!)*
 - gscan with filtering and tree (tree needed for cylc install)
+  - *(almost done, but need delta-driven for tree, and the tool-tips are trickier)*
 
 
 UIS
-- n=1 fixed window  (but consider n>1 perhaps ghost nodes, depending on)
-- started stopped flows
+- *n=1 fixed window sufficient for beta*
+  - *(but consider n>1 perhaps ghost nodes, depending on how well it works/looks)
+- *starting stopped flows*
 
 FLOW
 - rose suite-run migration, including install and new run semantics (CLI and dir structure)
-- delta-driven TUI: add a warning about big workflows (graphql subs at flow for deltas, is substantial work)
-- complete task state rationalization (queues: leave as is and explain queues invisible to the UI at the moment)
-- restore ssh messaging (8.0?) - just reimplement the old solution - but don't delay the beta.
+- delta-driven TUI:
+  - *graphql subs at flow for deltas, is substantial work*
+  - *otherwise, at least add a warning about big workflows, for beta*
+- complete task state rationalization
+  - *(queues: leave as is and explain queues invisible to the UI at the moment)*
+- restore ssh messaging (8.0?)
+  - decided to reimplement the old solution, *but don't delay the beta for this*
 - all config changes done
 
 DOCS
