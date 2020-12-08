@@ -2,9 +2,8 @@ cylc-7.8.7/7.9.2 release
 - [7.8.x closed](https://github.com/cylc/cylc-flow/milestone/82?closed=1)
 - [7.8.x open](https://github.com/cylc/cylc-flow/milestone/82)
 - what are the critical issues; who will make the release; when (this week?)
-
-- *DB write issues - needs review and merge*
-- *HO to do the release*
+   - *DB write issues - needs review and merge*
+   - *HO to do the release, with Slurm hetero jobs*
 
 Web UI
 - tree view mutations nearly done?
@@ -17,7 +16,7 @@ UIS
 - How best to add mutations for UIS services (e.g. suite start).
   - clean, install, run, from gscan
   - add to schema and have the resolver at UIS
-    - *(DS: parts of the schema can be imported as needed)*
+  - *(DS: parts of the schema can be imported as needed)*
   - *OS to post an issue*
  
 Datastore
