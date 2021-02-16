@@ -28,4 +28,4 @@
   - "What's new in Cylc 8"?
   - What's still missing, to be done by 8.0
   - Exactly how can the beta can be used (e.g. remote spawning not well tested yet?)
-- other?
+- other? ("execute user scripts in a subshell"??)
