@@ -4,7 +4,8 @@
 ## Cylc 8
 
 ### Admin
-- project funding next FY
+- project funding extension next FY?
+- possible 10 week internship at NIWA
 
 ### Done, or as good as, since last meeting
 - editable mutations
