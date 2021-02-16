@@ -6,6 +6,7 @@
 ### Admin
 - project funding extension next FY?
 - possible 10 week internship at NIWA
+- other?
 
 ### Done, or as good as, since last meeting
 - editable mutations
@@ -18,7 +19,12 @@
 - display task output messages (reactivity?)
 - hierarchical gscan
 - UIS start stopped flow
+- other?
 
 ### TODO beta release
 - (finish all above)
-- Docs: "What's new in Cylc 8"?
+- Docs:
+  - "What's new in Cylc 8"?
+  - What's still missing, to be done by 8.0
+  - Exactly how can the beta can be used (e.g. remote spawning not well tested yet?)
+- other?
