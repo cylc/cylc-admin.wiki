@@ -16,8 +16,9 @@
 - other?
 
 ### Outstanding problems and issues
-- display task output messages (reactivity?)
-- hierarchical gscan
+- display task output messages (reactivity?) https://github.com/cylc/cylc-ui/pull/530
+- deltas in gscan https://github.com/cylc/cylc-ui/pull/543
+- hierarchical gscan (blocked by item above) https://github.com/cylc/cylc-ui/pull/502
 - UIS start stopped flow
 - other?
 
