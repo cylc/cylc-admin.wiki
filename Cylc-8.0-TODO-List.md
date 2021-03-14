@@ -1,0 +1,65 @@
+### Flow
+
+- [ ] cylc review ~resurrection~ forward compat - https://github.com/cylc/cylc-flow/issues/4113
+- [x] Misc schema additions - https://github.com/cylc/cylc-flow/issues/3921
+- [x] cylc install
+  - [x] https://github.com/cylc/cylc-flow/issues/3889
+  - [x] https://github.com/cylc/cylc-flow/issues/3890
+- [ ] New cylc run semantics, and run-dir structure (via cylc install)
+  - [x] cylc install run name
+  - [ ] infer run name on the CLI where possible - https://github.com/cylc/cylc-flow/issues/3895
+- [x] rose-suite.conf plugin - https://github.com/cylc/cylc-flow/issues/3819
+- [x] cylc clean - https://github.com/cylc/cylc-flow/issues/3887
+- [ ] CLI auto-completion / universal ID - https://github.com/cylc/cylc-flow/issues/3592
+- [ ] Assorted CLI changes - (https://github.com/cylc/cylc-flow/issues/2972)
+- [ ] [OS, TP] Platforms, intelligent host selection - https://github.com/cylc/cylc-flow/issues/3827
+- [ ] re-implement edit-run (or replace with broadcast)
+  - [ ] https://github.com/cylc/cylc-flow/issues/3751
+  - [ ] (https://github.com/cylc/cylc-flow/issues/2687) -[HO?]
+- [ ] Reflow, assorted issues
+- [ ] Assorted tidying, tweaking and renaming
+- [ ] GraphQL subscriptions at the scheduler - https://github.com/cylc/cylc-flow/issues/3731
+- [ ] Delta driven TUI - https://github.com/cylc/cylc-flow/issues/3527, (https://github.com/cylc/cylc-flow/issues/3529, https://github.com/cylc/cylc-flow/issues/3464)
+- [ ] CLI via UIS - https://github.com/cylc/cylc-flow/issues/3528
+- [ ] [MH] Support TCP via SSH comms - https://github.com/cylc/cylc-flow/issues/3327
+- [x] Convert queues and is_held to ~xTriggers~ attrs
+- [x] Data store, event driven updates / remaining work / stabilisation
+- [x] Finish task state rationalization (also in the UI)
+
+### UIS
+
+- [x] Flow start service
+- [ ] Flow install service? (8.1.0?)
+- [ ] Basic offline data (stopped workflows, log files)
+  - [x] list installed/stopped workflows (to allow play)
+  - [ ] n=1+ window for stopped workflows loading from the DB
+  - [ ] log files
+- [ ] Authorisation
+- [ ] [DS] CLI authentication
+- [x] Automatically start UI Servers when the URL is visited (circa authorisation)
+- [ ] Multi-user functionality (mostly investigation and configuration work) - https://github.com/cylc/cylc-uiserver/issues/171
+
+### UI
+
+- [ ] Static graph viz - https://github.com/cylc/cylc-ui/issues/82
+- [ ] Graph View - https://github.com/cylc/cylc-ui/issues/74
+- [ ] Log / file viz
+- [ ] Broadcast view - https://github.com/cylc/cylc-ui/issues/463
+- [ ] Multiple selection - https://github.com/cylc/cylc-ui/issues/434
+- [x] Mutations (critical functionality implemented)
+  - [x] Api On The Fly - https://github.com/cylc/cylc-ui/issues/339
+  - [ ] Subscribe to mutation updates - https://github.com/cylc/cylc-ui/issues/135
+  - [ ] Beautify auto-generated mutation forms
+- [x] Gscan search & filter - https://github.com/cylc/cylc-ui/issues/337
+- [ ] xtriggers
+  - [ ] https://github.com/cylc/cylc-ui/issues/331
+  - [ ] https://github.com/cylc/cylc-ui/issues/49
+- [ ] UI Tour - https://github.com/cylc/cylc-ui/issues/155
+- [ ] Install workflows? (see UIS entry)
+
+### Docs
+
+- [ ] Terminology changes
+- [ ] Tutorial changes
+- [ ] User guide changes
+- [ ] Migration guide
