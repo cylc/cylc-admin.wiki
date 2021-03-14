@@ -1,5 +1,3 @@
-# Cylc 8.0b0
-
 ### UI
 
 - [x] tree view w/ integrated mutations, filtering etc.
