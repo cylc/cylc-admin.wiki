@@ -4,3 +4,10 @@ Main topic: [Cylc 8.0b0 TODO list](Cylc-8.0b0-TODO-list)
 Also:
 - what exactly should gscan (and its tooltips) display? (in Cylc 7 it is a summary of the current scheduler task pool, which makes less sense for Cylc 8)
 - should we allow `cylc play --force-rerun`? (without `cylc clean` first!)
+
+"Question" labeled issues:
+
+- https://github.com/cylc/cylc-flow/issues/3763
+- https://github.com/cylc/cylc-flow/issues/4112
+- https://github.com/cylc/cylc-flow/issues/4108
+- https://github.com/cylc/cylc-flow/issues/4039
