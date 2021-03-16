@@ -4,7 +4,7 @@
 - [ ] gscan (can bump to beta1 if not ready in time)
    - [x] search and filter
    - [ ] use deltas - PR https://github.com/cylc/cylc-ui/pull/543
-   - [ ] hierarchical gscan view / tree - PR https://github.com/cylc/cylc-ui/pull/502
+   - [ ] BUMP: hierarchical gscan view / tree - PR https://github.com/cylc/cylc-ui/pull/502
 
 ### UIS
 
@@ -14,18 +14,18 @@
 
 ### FLOW
 
-- [ ] rose suite-run migration
+- [x] rose suite-run migration
   - [x] remote file installation
   - [x] install
   - [x] re-install
   - [x] play
-  - [ ] mop-up (one cylc-flow issue [RD], some cylc-flow/cylc-rose PRs)
+  - [x] mop-up (one cylc-flow issue [RD], some cylc-flow/cylc-rose PRs)
 - [x] delta-driven TUI warn about big flows
 - [x] complete task state rationalization
-- [ ] [MH] restore ssh messaging (8.0?) (can bump to beta1)
+- [x] [MH] restore ssh messaging (8.0?) (can bump to beta1)
       - decided to reimplement the old solution, but don't delay the beta for this
 - [x] all config changes done (may still be a couple of small changes e.g. when we remove configurable run dirs)
-- [ ] platforms localhost bug https://github.com/cylc/cylc-flow/issues/4117
+- [x] platforms localhost bug https://github.com/cylc/cylc-flow/issues/4117
 
 ### DOCS
 
