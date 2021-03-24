@@ -10,7 +10,7 @@
 
 - [x] n=1 fixed window sufficient for beta
 - [x] starting stopped flows - https://github.com/cylc/cylc-uiserver/pull/175
-- [ ] Package UI - https://github.com/cylc/cylc-uiserver/issues/180
+- [x] Package UI - https://github.com/cylc/cylc-uiserver/issues/180
 
 ### FLOW
 
