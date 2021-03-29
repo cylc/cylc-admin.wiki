@@ -8,7 +8,8 @@ Beta release progress:
 - [x] UIS (GH) - in progress https://github.com/cylc/cylc-uiserver/pull/196
 - [x] UIS (PyPi)
 - [ ] UIS Forge
-- [ ] Rose (PyPi)
+- [x] Rose (GH)
+- [x] Rose (PyPi)
 - [ ] Rose (Forge)
 - [ ] Rose (GH Pages)
 - [ ] Cylc-Rose (PyPi)
