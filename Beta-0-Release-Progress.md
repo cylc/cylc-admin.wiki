@@ -5,8 +5,8 @@ Beta release progress:
 - [x] Flow (GH) - https://github.com/cylc/cylc-flow/releases/tag/8.0b0
 - [x] Flow (PyPi) - https://pypi.org/project/cylc-flow/
 - [ ] Flow (Forge) - pending
-- [ ] UIS (GH) - in progress https://github.com/cylc/cylc-uiserver/pull/196
-- [ ] UIS (PyPi)
+- [x] UIS (GH) - in progress https://github.com/cylc/cylc-uiserver/pull/196
+- [x] UIS (PyPi)
 - [ ] UIS Forge
 - [ ] Rose (PyPi)
 - [ ] Rose (Forge)
