@@ -11,7 +11,7 @@ Beta release progress:
 - [x] Rose (GH)
 - [x] Rose (PyPi)
 - [ ] Rose (Forge) - https://github.com/conda-forge/staged-recipes/pull/14422
-- [ ] Rose (GH Pages)
+- [x] Rose (GH Pages)
 - [ ] Cylc-Rose (PyPi)
 - [ ] Cylc-Rose (Forge)
 - [ ] Cylc (PyPi)
