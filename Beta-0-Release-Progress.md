@@ -16,5 +16,5 @@ Beta release progress:
 - [ ] Cylc-Rose (Forge)
 - [ ] Cylc (PyPi)
 - [ ] Cylc (Forge)
-- [ ] Cylc-Doc (GH Pages)
+- [x] Cylc-Doc (GH Pages)
 
