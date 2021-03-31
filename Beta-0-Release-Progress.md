@@ -4,7 +4,7 @@ Beta release progress:
 - [x] UI (Forge) - https://anaconda.org/conda-forge/cylc-ui
 - [x] Flow (GH) - https://github.com/cylc/cylc-flow/releases/tag/8.0b0
 - [x] Flow (PyPi) - https://pypi.org/project/cylc-flow/
-- [ ] Flow (Forge) - pending
+- [x] Flow (Forge)
 - [x] UIS (GH) - https://github.com/cylc/cylc-uiserver/pull/196
 - [x] UIS (PyPi) - https://pypi.org/project/cylc-uiserver/
 - [ ] UIS (Forge) - https://github.com/conda-forge/cylc-uiserver-feedstock/pull/12
