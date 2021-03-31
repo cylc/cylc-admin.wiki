@@ -10,7 +10,7 @@ Beta release progress:
 - [ ] UIS (Forge) - https://github.com/conda-forge/cylc-uiserver-feedstock/pull/12
 - [x] Rose (GH)
 - [x] Rose (PyPi)
-- [ ] Rose (Forge) - https://github.com/conda-forge/staged-recipes/pull/14422
+- [x] Rose (Forge) - https://github.com/conda-forge/staged-recipes/pull/14422
 - [x] Rose (GH Pages)
 - [x] Cylc-Rose (GH)
 - [x] Cylc-Rose (PyPi)
