@@ -5,7 +5,7 @@
 - [x] cylc install
   - [x] https://github.com/cylc/cylc-flow/issues/3889
   - [x] https://github.com/cylc/cylc-flow/issues/3890
-- [ ] New cylc run semantics, and run-dir structure (via cylc install)
+- [x] New cylc run semantics, and run-dir structure (via cylc install)
   - [x] cylc install run name
   - [ ] infer run name on the CLI where possible - https://github.com/cylc/cylc-flow/issues/3895
 - [x] rose-suite.conf plugin - https://github.com/cylc/cylc-flow/issues/3819
