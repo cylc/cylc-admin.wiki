@@ -4,7 +4,9 @@
 - [ ] gscan (can bump to beta1 if not ready in time)
    - [x] search and filter
    - [ ] use deltas - PR https://github.com/cylc/cylc-ui/pull/543
-   - [ ] BUMP: hierarchical gscan view / tree - PR https://github.com/cylc/cylc-ui/pull/502
+       - BUMPED (non-deltas OK now with state-totals use)
+   - [ ] hierarchical gscan view / tree - PR https://github.com/cylc/cylc-ui/pull/502
+       - BUMPED (not essential for beta-0)
 
 ### UIS
 
@@ -30,4 +32,4 @@
 ### DOCS
 
 - how much/little can we get away with for b0?
-- [ ] doc Issue for essential b0 docs (minimal) (b0 users should be advanced users)
+- [x] essential b0 docs (minimal) (b0 users should be advanced users)
