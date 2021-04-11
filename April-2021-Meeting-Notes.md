@@ -10,6 +10,7 @@ Problems?
   - pending rename/move GraphQL delta
 * Hierarchical GScan <https://github.com/cylc/cylc-ui/pull/502>
   - pending GScan deltas :point_up: 
+* Table view status <https://github.com/cylc/cylc-ui/issues/631>
 
 ### Packaging
 
