@@ -18,3 +18,5 @@ Problems?
 * close Packaging end-game issue? <https://github.com/cylc/cylc-admin/issues/27>
 
 ## Next meeting
+
+* GH actions DNS problems
