@@ -7,15 +7,11 @@ Problems?
 ### UI
 
 * GScan Deltas <https://github.com/cylc/cylc-ui/pull/543>
-  - pending rename/move GraphQL delta
+  - pending workflow rename/move/remove GraphQL delta
+  - (and viewing source workflows?)
 * Hierarchical GScan <https://github.com/cylc/cylc-ui/pull/502>
   - pending GScan deltas :point_up: 
 * Table view status <https://github.com/cylc/cylc-ui/issues/631>
-
-### UI/UIS
-
-* workflow deleted deltas
-* (uninstalled src workflows?)
 
 ### Packaging
 
@@ -23,15 +19,16 @@ Problems?
 * close Packaging end-game issue? <https://github.com/cylc/cylc-admin/issues/27>
 
 ### Documentation
-* things that won't work as expected, e.g. `cylc hold`
-* (terminology)
+* things that don't work as expected, e.g. `cylc hold`
+* terminology: time to completely excise "suite"
 
 ### 8.0b1 release?
-  - content
+  - content: minimal authorisation, ...?
 
 * Priorities pre-8.0.0:
   - bug fixes
-  - deployment testing and documentation
+  - deployment testing
+  - documentation
   - cross-user and authorization
   - performance testing 
 
@@ -41,3 +38,4 @@ Problems?
 
 ## Next meeting
 
+- 1st or 2nd Wednesday of May?
