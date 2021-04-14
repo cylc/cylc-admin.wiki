@@ -23,6 +23,7 @@ Problems?
 * close Packaging end-game issue? <https://github.com/cylc/cylc-admin/issues/27>
 
 ### Documentation
+* things that won't work as expected, e.g. `cylc hold`
 
 ### 8.0b1 release?
   - content
