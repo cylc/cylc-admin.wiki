@@ -12,10 +12,17 @@ Problems?
   - pending GScan deltas :point_up: 
 * Table view status <https://github.com/cylc/cylc-ui/issues/631>
 
+### UI/UIS
+
+* workflow deleted deltas
+* (uninstalled src workflows?)
+
 ### Packaging
 
 * proposal: meta-package <https://github.com/cylc/cylc-flow/pull/4158>
 * close Packaging end-game issue? <https://github.com/cylc/cylc-admin/issues/27>
+
+### Documentation
 
 ### 8.0b1 release?
   - content
