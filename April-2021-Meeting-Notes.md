@@ -24,6 +24,7 @@ Problems?
 
 ### Documentation
 * things that won't work as expected, e.g. `cylc hold`
+* (terminology)
 
 ### 8.0b1 release?
   - content
