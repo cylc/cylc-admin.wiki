@@ -21,7 +21,7 @@
 - [ ] GraphQL subscriptions at the scheduler - https://github.com/cylc/cylc-flow/issues/3731
 - [ ] Delta driven TUI - https://github.com/cylc/cylc-flow/issues/3527, (https://github.com/cylc/cylc-flow/issues/3529, https://github.com/cylc/cylc-flow/issues/3464)
 - [ ] CLI via UIS - https://github.com/cylc/cylc-flow/issues/3528
-- [ ] [MH] Support TCP via SSH comms - https://github.com/cylc/cylc-flow/issues/3327
+- [x] Support TCP via SSH comms - https://github.com/cylc/cylc-flow/issues/3327
 - [x] Convert queues and is_held to ~xTriggers~ attrs
 - [x] Data store, event driven updates / remaining work / stabilisation
 - [x] Finish task state rationalization (also in the UI)
