@@ -15,7 +15,7 @@ Beta release progress:
 - [x] Cylc-Rose (GH)
 - [x] Cylc-Rose (PyPi) - https://pypi.org/project/cylc-rose/
 - [x] Cylc-Rose (Forge) - https://anaconda.org/conda-forge/cylc-rose
-- [ ] Cylc (PyPi)
-- [ ] Cylc (Forge)
+- [x] Cylc (PyPi)
+- [x] Cylc (Forge)
 - [x] Cylc-Doc (GH Pages)
 
