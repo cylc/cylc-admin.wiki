@@ -38,6 +38,7 @@
 - [ ] [DS] CLI authentication
 - [x] Automatically start UI Servers when the URL is visited (circa authorisation)
 - [ ] Multi-user functionality (mostly investigation and configuration work) - https://github.com/cylc/cylc-uiserver/issues/171
+- [ ] Load balancing UIS spawner - https://github.com/cylc/cylc-uiserver/issues/137
 
 ### UI
 
