@@ -1,6 +1,7 @@
 ### Flow
 
-- [ ] cylc review ~resurrection~ forward compat - https://github.com/cylc/cylc-flow/issues/4113
+- [x] cylc review ~resurrection~ forward compat - https://github.com/cylc/cylc-flow/issues/4113
+  - [ ] https://github.com/cylc/cylc-flow/issues/4170
 - [x] Misc schema additions - https://github.com/cylc/cylc-flow/issues/3921
 - [x] cylc install
   - [x] https://github.com/cylc/cylc-flow/issues/3889
