@@ -19,6 +19,8 @@
   - [ ] (https://github.com/cylc/cylc-flow/issues/2687) -[HO?]
 - [ ] Reflow, assorted issues
 - [ ] Assorted tidying, tweaking and renaming
+  - [x] suite -> flow - https://github.com/cylc/cylc-flow
+  - [ ] review cli/gql schema/parsec schema docs - https://github.com/cylc/cylc-flow/issues/4091
 - [ ] GraphQL subscriptions at the scheduler - https://github.com/cylc/cylc-flow/issues/3731
 - [ ] Delta driven TUI - https://github.com/cylc/cylc-flow/issues/3527, (https://github.com/cylc/cylc-flow/issues/3529, https://github.com/cylc/cylc-flow/issues/3464)
 - [ ] CLI via UIS - https://github.com/cylc/cylc-flow/issues/3528
