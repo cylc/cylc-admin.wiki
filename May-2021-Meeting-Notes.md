@@ -19,6 +19,8 @@ Work in progress
 
 TODO
 - graphql subscriptions at the scheduler (DS ready to do it)
+- (major items reminder: https://github.com/cylc/cylc-admin/wiki/Cylc-8.0-TODO-List)
+- thoughts on prioritization from here on?
 
 Other
 - Altair update
