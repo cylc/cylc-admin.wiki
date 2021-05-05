@@ -12,6 +12,7 @@ Work in progress
 - task hold
 - runhead pool -> runhead-limited indicator flag
 - xtriggered indicator flag, as interim measure? (before https://github.com/cylc/cylc-ui/issues/331)
+  - (multiple flags?)
 - intelligent host select
 - "expanded workflow status deltas": looks like DS has nailed this, but we need to review it https://github.com/cylc/cylc-uiserver/pull/212
 - UI: 9 PRs in progress, most are fairly simple, except for gscan deltas & hierarchical
