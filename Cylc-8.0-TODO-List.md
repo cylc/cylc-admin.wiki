@@ -11,6 +11,10 @@
   - [ ] infer run name on the CLI where possible - https://github.com/cylc/cylc-flow/issues/3895
 - [x] rose-suite.conf plugin - https://github.com/cylc/cylc-flow/issues/3819
 - [x] cylc clean - https://github.com/cylc/cylc-flow/issues/3887
+  - [x] local clean
+  - [x] remote clean
+  - [ ] targeted clean
+  - [ ] cycle aware housekeeping
 - [ ] CLI auto-completion / universal ID - https://github.com/cylc/cylc-flow/issues/3592
 - [ ] Assorted CLI changes - (https://github.com/cylc/cylc-flow/issues/2972)
 - [ ] [OS, TP] Platforms, intelligent host selection - https://github.com/cylc/cylc-flow/issues/3827
