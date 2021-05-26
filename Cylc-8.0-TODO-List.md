@@ -14,20 +14,19 @@
   - [x] local clean
   - [x] remote clean
   - [ ] targeted clean
-  - [ ] cycle aware housekeeping
 - [ ] CLI auto-completion / universal ID - https://github.com/cylc/cylc-flow/issues/3592
 - [ ] Assorted CLI changes - (https://github.com/cylc/cylc-flow/issues/2972)
 - [ ] [OS, TP] Platforms, intelligent host selection - https://github.com/cylc/cylc-flow/issues/3827
-- [ ] re-implement edit-run (or replace with broadcast)
+- [ ] (possible bump to 8.x) re-implement edit-run (or replace with broadcast)
   - [ ] https://github.com/cylc/cylc-flow/issues/3751
   - [ ] (https://github.com/cylc/cylc-flow/issues/2687) -[HO?]
-- [ ] Reflow, assorted issues
+- [ ] (possible bump to 8.x - call this a beta feature for now?) Reflow, assorted issues
 - [ ] Assorted tidying, tweaking and renaming
   - [x] suite -> flow - https://github.com/cylc/cylc-flow
   - [ ] review cli/gql schema/parsec schema docs - https://github.com/cylc/cylc-flow/issues/4091
-- [ ] GraphQL subscriptions at the scheduler - https://github.com/cylc/cylc-flow/issues/3731
-- [ ] Delta driven TUI - https://github.com/cylc/cylc-flow/issues/3527, (https://github.com/cylc/cylc-flow/issues/3529, https://github.com/cylc/cylc-flow/issues/3464)
-- [ ] CLI via UIS - https://github.com/cylc/cylc-flow/issues/3528
+- [ ] (possible bump to 8.x) GraphQL subscriptions at the scheduler - https://github.com/cylc/cylc-flow/issues/3731
+- [ ] (possible bump to 8.x) Delta driven TUI - https://github.com/cylc/cylc-flow/issues/3527, (https://github.com/cylc/cylc-flow/issues/3529, https://github.com/cylc/cylc-flow/issues/3464)
+- [ ] (possible bump to 8.x) CLI via UIS - https://github.com/cylc/cylc-flow/issues/3528
 - [x] Support TCP via SSH comms - https://github.com/cylc/cylc-flow/issues/3327
 - [x] Convert queues and is_held to ~xTriggers~ attrs
 - [x] Data store, event driven updates / remaining work / stabilisation
@@ -37,12 +36,13 @@
 
 - [x] Flow start service
 - [ ] Flow install service? (8.1.0?)
-- [ ] Basic offline data (stopped workflows, log files)
+- [ ] Basic offline data (stopped workflows & log files)
+  - [x] stopped workflows in gscan
   - [x] list installed/stopped workflows (to allow play)
-  - [ ] n=1+ window for stopped workflows loading from the DB
+  - [ ] (possible bump to 8.x) n=1+ window loading from the DB
   - [ ] log files
 - [ ] Authorisation
-- [ ] [DS] CLI authentication
+- [ ] (possible bump to 8.x) [DS] CLI authentication
 - [x] Automatically start UI Servers when the URL is visited (circa authorisation)
 - [ ] Multi-user functionality (mostly investigation and configuration work) - https://github.com/cylc/cylc-uiserver/issues/171
 - [ ] Load balancing UIS spawner - https://github.com/cylc/cylc-uiserver/issues/137
@@ -52,11 +52,11 @@
 - [ ] Static graph viz - https://github.com/cylc/cylc-ui/issues/82
 - [ ] Graph View - https://github.com/cylc/cylc-ui/issues/74
 - [ ] Log / file viz
-- [ ] Broadcast view - https://github.com/cylc/cylc-ui/issues/463
-- [ ] Multiple selection - https://github.com/cylc/cylc-ui/issues/434
+- [ ] (possible bump to 8.x) Broadcast view - https://github.com/cylc/cylc-ui/issues/463
+- [ ] (possible bump to 8.x) Multiple selection - https://github.com/cylc/cylc-ui/issues/434
 - [x] Mutations (critical functionality implemented)
   - [x] Api On The Fly - https://github.com/cylc/cylc-ui/issues/339
-  - [ ] Subscribe to mutation updates - https://github.com/cylc/cylc-ui/issues/135
+  - [ ] (possible bump to 8.x) Subscribe to mutation updates - https://github.com/cylc/cylc-ui/issues/135
   - [ ] Beautify auto-generated mutation forms
 - [x] Gscan search & filter - https://github.com/cylc/cylc-ui/issues/337
 - [ ] xtriggers
