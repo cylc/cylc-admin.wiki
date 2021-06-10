@@ -8,15 +8,15 @@
   - [x] https://github.com/cylc/cylc-flow/issues/3890
 - [x] New cylc run semantics, and run-dir structure (via cylc install)
   - [x] cylc install run name
-  - [ ] infer run name on the CLI where possible - https://github.com/cylc/cylc-flow/issues/3895
+  - [ ] [RD] infer run name on the CLI where possible - https://github.com/cylc/cylc-flow/issues/3895
 - [x] rose-suite.conf plugin - https://github.com/cylc/cylc-flow/issues/3819
 - [x] cylc clean - https://github.com/cylc/cylc-flow/issues/3887
   - [x] local clean
   - [x] remote clean
-  - [ ] targeted clean
+  - [ ] [RD] targeted clean - https://github.com/cylc/cylc-flow/pull/4237
 - [ ] CLI auto-completion / universal ID - https://github.com/cylc/cylc-flow/issues/3592
 - [x] Assorted CLI changes - (https://github.com/cylc/cylc-flow/issues/2972)
-- [ ] [OS, TP] Platforms, intelligent host selection - https://github.com/cylc/cylc-flow/issues/3827
+- [ ] [TP] Platforms, intelligent host selection - https://github.com/cylc/cylc-flow/issues/3827
 - [ ] (possible bump to 8.x) re-implement edit-run (or replace with broadcast)
   - [ ] https://github.com/cylc/cylc-flow/issues/3751
   - [ ] (https://github.com/cylc/cylc-flow/issues/2687) -[HO?]
@@ -35,17 +35,19 @@
 ### UIS
 
 - [x] Flow start service
-- [ ] Flow install service? (8.1.0?)
+- [ ] Flow install service?
 - [ ] Basic offline data (stopped workflows & log files)
   - [x] stopped workflows in gscan
   - [x] list installed/stopped workflows (to allow play)
-  - [ ] (possible bump to 8.x) n=1+ window loading from the DB
+  - [ ] (possible bump to 8.x) n=1 window loading from the DB (for stopped workflows)
+  - [ ] (possible bump to 8.x) n=1+ window loading from the DB (stopped / running workflows)
   - [ ] log files
-- [ ] Authorisation
 - [ ] (possible bump to 8.x) [DS] CLI authentication
 - [x] Automatically start UI Servers when the URL is visited (circa authorisation)
-- [ ] Multi-user functionality (mostly investigation and configuration work) - https://github.com/cylc/cylc-uiserver/issues/171
-- [ ] Load balancing UIS spawner - https://github.com/cylc/cylc-uiserver/issues/137
+- [ ] [MH] Multi-user functionality (mostly investigation and configuration work) - https://github.com/cylc/cylc-uiserver/issues/171
+  - [ ] [OS] Jupyter Server - https://github.com/cylc/cylc-uiserver/issues/219
+  - [ ] [MH] Authorisation
+- [ ] [OS] Load balancing UIS spawner - https://github.com/cylc/cylc-uiserver/issues/137
 
 ### UI
 
