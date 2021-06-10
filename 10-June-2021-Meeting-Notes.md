@@ -25,6 +25,7 @@ OS
  - ...
 
 DM
+ - (ICM Cylc support?)
  - ...
 
 RD
@@ -37,6 +38,7 @@ HO
  - some smaller stuff e.g.:
    - done: fix manual triggering of queued tasks (SoD)
    - done: inherited parameter env fix
+   - NIWA end of FY Cylc and UMP project reporting and start of FY proposals  :grimacing:  
 
 ## 8.0.0 release
 
