@@ -13,19 +13,23 @@ BK
  - merging subscriptions
 
 DS
+ - workflow status deltas: done?
+ - multiple subscriptions per request issue: done?
  - ...
 
 TP
  - intelligent host select 
 
 OS
+ - load balanced spawner
  - ...
 
 DM
- - workflow status deltas 
+ - ...
 
 RD
  - task hold 
+ - targeted clean
 
 HO
  - done: remove runahead pool, expose runahead limiting (c.f. queued, held; note not done with xtriggered)
@@ -36,7 +40,7 @@ HO
 
 ## 8.0.0 release
 
-- end of June?? 
+- **end of June?**
 - exactly what do we need to finish first?
   - [Cylc 8.0 TODO List](https://github.com/cylc/cylc-admin/wiki/Cylc-8.0-TODO-List)
 
