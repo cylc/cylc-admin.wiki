@@ -26,7 +26,7 @@ TP
 
 OS
  - load balanced spawner
- - ...
+ - jupyter server
 
 DM
  - (ICM Cylc support?)
