@@ -26,11 +26,11 @@ RD
  - task hold 
 
 HO
- - remove runahead pool, expose runahead limiting (c.f. queued, held; note not done with xtriggered)
- - start from specified tasks (SoD)
+ - done: remove runahead pool, expose runahead limiting (c.f. queued, held; note not done with xtriggered)
+ - done: start from specified tasks (SoD)
  - some smaller stuff e.g.:
-   - fix manual triggering of queued tasks (SoD)
-   - inherited parameter env fix
+   - done: fix manual triggering of queued tasks (SoD)
+   - done: inherited parameter env fix
 
 ## 8.0.0 release
 
