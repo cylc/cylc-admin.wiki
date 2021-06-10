@@ -1,8 +1,8 @@
 
-Sites
-- any more Cylc 8 issues?
+**Sites**
+- any new Cylc 8 issues?
 
-Quick summaries of what we've each been working on, main issues and problems, thoughts on priorities, etc.
+**Quick summaries of what we've each been working on, main issues and problems, etc.**
 
 MH
  - authorization
