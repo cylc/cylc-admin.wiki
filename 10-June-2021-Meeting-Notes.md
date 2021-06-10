@@ -7,6 +7,9 @@ Quick summaries of what we've each been working on, main issues and problems, th
 MH
  - authorization
     - can we resolve remaining questions now? 
+      - access group names and mapping to commands and queries
+      - behaviour if config file permission are too loose
+      - implementation options A, B, or C??
 
 BK
  - gscan deltas
