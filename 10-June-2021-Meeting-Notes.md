@@ -1,4 +1,6 @@
 
+Sites
+- any more Cylc 8 issues?
 
 Quick summaries of what we've each been working on, main issues and problems, thoughts on priorities, etc.
 
