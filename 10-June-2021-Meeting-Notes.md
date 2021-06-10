@@ -38,6 +38,7 @@ HO
 
 - end of June?? 
 - exactly what do we need to finish first?
+  - [Cylc 8.0 TODO List](https://github.com/cylc/cylc-admin/wiki/Cylc-8.0-TODO-List)
 
 ## AOB?
 
