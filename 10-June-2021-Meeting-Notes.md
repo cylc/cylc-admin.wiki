@@ -22,6 +22,7 @@ DS
 
 TP
  - intelligent host select 
+ - cylc review status
 
 OS
  - load balanced spawner
