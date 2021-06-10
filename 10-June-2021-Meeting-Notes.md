@@ -1,0 +1,46 @@
+
+
+Quick summaries of what we've each been working on, main issues and problems, thoughts on priorities, etc.
+
+MH
+ - authorization
+    - can we resolve remaining questions now? 
+
+BK
+ - gscan deltas
+ - merging subscriptions
+
+DS
+ - ...
+
+TP
+ - intelligent host select 
+
+OS
+ - ...
+
+DM
+ - workflow status deltas 
+
+RD
+ - task hold 
+
+HO
+ - remove runahead pool, expose runahead limiting (c.f. queued, held; note not done with xtriggered)
+ - start from specified tasks (SoD)
+ - some smaller stuff e.g.:
+   - fix manual triggering of queued tasks (SoD)
+   - inherited parameter env fix
+
+## 8.0.0 release
+
+- end of June?? 
+- exactly what do we need to finish first?
+
+## AOB?
+
+What should HO present the UM Workshop next week?
+- [Quick Summary Of Changes](https://cylc.github.io/cylc-doc/nightly/html/7-to-8/summary.html)
+- Expected 8.0 release date
+- What's still missing, future work
+
