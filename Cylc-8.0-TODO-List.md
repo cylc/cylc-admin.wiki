@@ -8,7 +8,7 @@
   - [x] https://github.com/cylc/cylc-flow/issues/3890
 - [x] New cylc run semantics, and run-dir structure (via cylc install)
   - [x] cylc install run name
-  - [ ] [RD] infer run name on the CLI where possible - https://github.com/cylc/cylc-flow/issues/3895
+  - [ ] [RD] infer run name on the CLI where possible - https://github.com/cylc/cylc-flow/pull/4285
 - [x] rose-suite.conf plugin - https://github.com/cylc/cylc-flow/issues/3819
 - [x] cylc clean - https://github.com/cylc/cylc-flow/issues/3887
   - [x] local clean
