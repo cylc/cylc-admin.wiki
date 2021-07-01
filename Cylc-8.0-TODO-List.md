@@ -46,7 +46,7 @@
 - [x] Automatically start UI Servers when the URL is visited (circa authorisation)
 - [ ] [MH] Multi-user functionality (mostly investigation and configuration work) - https://github.com/cylc/cylc-uiserver/issues/171
   - [ ] [OS] Jupyter Server - https://github.com/cylc/cylc-uiserver/issues/219
-  - [ ] [MH] Authorisation
+  - [ ] [MH] Authorisation - https://github.com/cylc/cylc-uiserver/pull/204
 - [ ] [OS] Load balancing UIS spawner - https://github.com/cylc/cylc-uiserver/issues/137
 
 ### UI
