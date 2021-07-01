@@ -14,7 +14,7 @@
   - [x] local clean
   - [x] remote clean
   - [x] targeted clean - https://github.com/cylc/cylc-flow/pull/4237
-- [ ] CLI auto-completion / universal ID - https://github.com/cylc/cylc-flow/issues/3592
+- [ ] [OS] CLI auto-completion / universal ID - https://github.com/cylc/cylc-flow/issues/3592
 - [x] Assorted CLI changes - (https://github.com/cylc/cylc-flow/issues/2972)
 - [ ] [TP] Platforms, intelligent host selection - https://github.com/cylc/cylc-flow/issues/3827
 - [ ] (possible bump to 8.x) re-implement edit-run (or replace with broadcast)
