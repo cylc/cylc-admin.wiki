@@ -26,7 +26,7 @@ What's still TBD?
 
 ## AOB?
 - UMP contract
-- "semi-absolute triggers"? (Yikes)
+- "semi-absolute triggers"? (Yikes) https://github.com/cylc/cylc-flow/issues/4316
 - post-8.0 stuff in progress
   - GraphQL subscriptions at the scheduler 
 - next meeting?
