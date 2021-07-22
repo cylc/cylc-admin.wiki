@@ -3,7 +3,7 @@ Apologies:
 - DS
 
 ## Cylc 7 next release
-- minor bug fix(es)
+- minor bug fix(es) - GUI and `cylc review`
 - need to avoid messing with Cylc 8 run-dirs
 
 ## Cylc 8.0b2
