@@ -15,6 +15,7 @@ What's still TBD?
 - BUG: `cylc reinstall` nukes scheduler work dir
 - **optional/expected outputs**
 - intelligent host select (~done?)
+- authorisation (~done?)
 - integer flow labels (~done)
 - infer run number (~done)
 - UI: hierarchical gscan (~done)
