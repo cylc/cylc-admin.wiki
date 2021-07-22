@@ -8,6 +8,7 @@ Apologies:
 
 ## Cylc 8.0b2
 - almost done?
+- 9 open issues, but most can be bumped: https://github.com/cylc/cylc-flow/milestone/93
 
 ### Cylc 8.0 
 
