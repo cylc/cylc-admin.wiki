@@ -24,6 +24,7 @@ What's still TBD?
 - a bunch of ~smaller PRs
 - anything else?
   - 94 Open Issues :scream: https://github.com/cylc/cylc-flow/issues?q=is%3Aopen+is%3Aissue+milestone%3Acylc-8.0.0
+  - need to decide any that are critical, and bump the rest
 - RELEASE DATE?
 
 ## AOB?
