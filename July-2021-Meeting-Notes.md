@@ -63,4 +63,5 @@ What's still TBD?
   - DM are from 18 August
   - ~Tuesday 17th August, same time
 - JR: a week in August to do a POC, at BOM
-- MO has some include/exclude-at-startup suites, is SOS-specific. Is impossible to support with SoD? Need to obsolete it, or say "unsupported" and point to a migration page. Probably easily down with "optional outputs"
+- MO has some include/exclude-at-startup suites, is SOS-specific. Is impossible to support with SoD? Need to obsolete it, or say "unsupported" and point to a migration page. Probably easily down with "optional outputs". Note an 8.0 blocker
+- put links to migration guide in certain error messages
