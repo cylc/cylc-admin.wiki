@@ -13,8 +13,21 @@ BK
   * Table view
   * Propagate status in the GScan hierarchy
 
+OS
+
+- Jupyter Server work.
+- Trying and failing to keep up with reviewing.
+
 ## 8.0.0 release
 
 What's still TBD?
 
+## Discuss
+
+* https://github.com/cylc/cylc-flow/issues/3704
+
 ## AOB?
+
+## Open Questions
+
+https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc
