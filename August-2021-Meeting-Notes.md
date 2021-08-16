@@ -15,6 +15,7 @@ BK
 
 OS
 
+- 8.0b2 release.
 - Jupyter Server work.
 - Trying and failing to keep up with reviewing.
 
