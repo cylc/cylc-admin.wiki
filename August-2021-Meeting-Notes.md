@@ -19,6 +19,14 @@ OS
 - Jupyter Server work.
 - Trying and failing to keep up with reviewing.
 
+RD
+
+- Centralised reg parsing & infer run number
+- Conditional prerequisite bug
+- Cylc 7
+    - better handling of Cylc 8 workflows
+    - store cycle point TZ in DB
+
 ## 8.0.0 release
 
 What's still TBD?
