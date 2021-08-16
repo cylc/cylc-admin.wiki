@@ -34,6 +34,8 @@ What's still TBD?
 ## Discuss
 
 * https://github.com/cylc/cylc-flow/issues/3704
+* https://github.com/cylc/cylc-flow/issues/3293
+* https://github.com/cylc/cylc-flow/issues/3332 (DM: I propose we leave behaviour as is and document clearly)
 
 ## AOB?
 
