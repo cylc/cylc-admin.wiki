@@ -92,3 +92,5 @@ What's still TBD?
 ## Open Questions (any time left over)
 
 https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc
+
+## Next videoconference
