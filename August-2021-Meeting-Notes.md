@@ -36,7 +36,10 @@ HO
 - integer flow numbers (already discussed, but not finished off and reviewed)
 
 MH
-- 
+- Finished Auth work
+- Review Jupyter Server
+- Auth UI greying buttons
+- Getting Auth working with Jupyter Server
 
 TP
 - IHS From Platforms
