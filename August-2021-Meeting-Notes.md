@@ -58,11 +58,13 @@ MH
 
 TP
 - IHS From Platforms
+  - *ready to go*
 - Cylc Rose Fixes 
   - Work with list, validate, graph
   - Template var handling bug
 - Documentation - Rose Stem
 - Smallfix Cylc Review
+  - *TP can do any further fixes*
 - Warnif StopCP > FinalCP
 
 
