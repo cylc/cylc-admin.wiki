@@ -60,11 +60,13 @@ TP
 - IHS From Platforms
   - *ready to go*
 - Cylc Rose Fixes 
-  - Work with list, validate, graph
+  - Work with list, validate, graph, config
   - Template var handling bug
-- Documentation - Rose Stem
-- Smallfix Cylc Review
-  - *TP can do any further fixes*
+- Documentation - Various
+- Cylc Report timings
+  - Cylc 7: Cause mysterious (probably pandas version related), PR up.
+  - Cylc 8: Most obvious failure merged. Ticket raised to look for other failures.
+  - We have at least one user at MO.
 - Warnif StopCP > FinalCP
 
 
