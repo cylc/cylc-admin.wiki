@@ -11,36 +11,50 @@ BK
   - *OS have contributed a change to J-server*
 - Review Mel's Authorization PR's
   - *ready to go in*
-  - *OS J-server to go in first then MH to rebase* 
+  - *OS J-server to go in first then MH to rebase*
   - *Let's get J-server in quickly*
 - Trying to start using milestones for UI, focusing on 0.6 and avoiding adding more things, or work on 1.0 issues
 - 0.6
-  * Table view
-  * Propagate status in the GScan hierarchy
+  - Table view
+    - (priority)
+  - Propagate status in the GScan hierarchy
+  - *hunt down any tracebacks and errors we might see in the UI*
+  - *TODO test UI master memory footprint* 
 
 OS
 
 - 8.0b2 release.
-- Jupyter Server work.
-- Trying and failing to keep up with reviewing.
+  - *auto-release actions worked great*
+  - *now have unix builds incl. mac os*
+  - *TODO: can we delete the earlier meta-package releases? and turn the meta package into a stub?*
+- Jupyter Server work
+- Trying and failing to keep up with reviewing
 
 RD
 
 - Centralised reg parsing & infer run number
+  *ready to go in: one-stop for CLI, infers runN*
 - Conditional prerequisite bug
+  - *in progress*
 - Cylc 7
     - better handling of Cylc 8 workflows
+      - *stops Cylc messing with Cylc 8 workflows*
     - store cycle point TZ in DB
+      - (*back port*)
+     - *TODO NEED A Cylc 7 RELEASE FOR THIS - HO*
 
 HO
 
 - required and optional outputs
   - [proposal](https://cylc.github.io/cylc-admin/proposal-new-output-syntax.html)
   - [PR cylc-flow#4343](https://github.com/cylc/cylc-flow/pull/4343)
+  - *(Cylc 7 back-compat!)*
 - integer flow numbers (already discussed, but not finished off and reviewed)
+ 
 
 MH
 - *greyed-out UI mutations for not-authorized*
+
 
 TP
 - IHS From Platforms
@@ -53,6 +67,10 @@ TP
 
 
 ## 8.0.0 release
+
+- *In September*
+- *Next UIS release should be all the multi-user multi-server functionality*
+  - another beta release with J-server
 
 What's still TBD?
 
