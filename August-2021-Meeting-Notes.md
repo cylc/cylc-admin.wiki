@@ -38,7 +38,13 @@ MH
 - 
 
 TP
-- 
+- IHS From Platforms
+- Cylc Rose Fixes 
+  - Work with list, validate, graph
+  - Template var handling bug
+- Documentation - Rose Stem
+- Smallfix Cylc Review
+- Warnif StopCP > FinalCP
 
 
 ## 8.0.0 release
