@@ -27,9 +27,19 @@ RD
     - better handling of Cylc 8 workflows
     - store cycle point TZ in DB
 
+HO
+
+- required and optional outputs
+  - [proposal](https://cylc.github.io/cylc-admin/proposal-new-output-syntax.html)
+  - [PR cylc-flow#4343](https://github.com/cylc/cylc-flow/pull/4343)
+- integer flow numbers
+
 ## 8.0.0 release
 
 What's still TBD?
+
+- [8.0b3 milestone](https://github.com/cylc/cylc-flow/pulls?q=is%3Aopen+is%3Apr+milestone%3Acylc-8.0b3)
+- [8.0 milestone](https://github.com/cylc/cylc-flow/pulls?q=is%3Aopen+is%3Apr+milestone%3Acylc-8.0.0)
 
 ## Discuss
 
