@@ -53,7 +53,10 @@ HO
  
 
 MH
+- Finished Auth work
 - *greyed-out UI mutations for not-authorized*
+- Review Jupyter Server
+- Getting Auth working with Jupyter Server
 
 
 TP
