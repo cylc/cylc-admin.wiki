@@ -10,6 +10,9 @@ BK
   - *(also corrects deficiencies, e.g. internal SSL, distributed UISs, which we won't have to reinvent ourselves; has a magic switch to go between single user and hub use - for using J-hub on the front multi-user)*
   - *OS have contributed a change to J-server*
 - Review Mel's Authorization PR's
+  - *ready to go in*
+  - *OS J-server to go in first then MH to rebase* 
+  - *Let's get J-server in quickly*
 - Trying to start using milestones for UI, focusing on 0.6 and avoiding adding more things, or work on 1.0 issues
 - 0.6
   * Table view
