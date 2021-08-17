@@ -32,7 +32,14 @@ HO
 - required and optional outputs
   - [proposal](https://cylc.github.io/cylc-admin/proposal-new-output-syntax.html)
   - [PR cylc-flow#4343](https://github.com/cylc/cylc-flow/pull/4343)
-- integer flow numbers
+- integer flow numbers (already discussed, but not finished off and reviewed)
+
+MH
+- 
+
+TP
+- 
+
 
 ## 8.0.0 release
 
