@@ -40,7 +40,7 @@ HO
 - integer flow numbers (already discussed, but not finished off and reviewed)
 
 MH
-- 
+- *greyed-out UI mutations for not-authorized*
 
 TP
 - IHS From Platforms
