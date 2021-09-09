@@ -2,6 +2,8 @@
 
 - any new Cylc 8 issues?
 
+- graphql.error.located_error.GraphQLLocatedError https://github.com/cylc/cylc-uiserver/issues/244 (BK: seeing this everyday while working on the UI)
+
 **Quick summaries of what we've each been working on, main issues and problems, etc.**
 
 BK
