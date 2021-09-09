@@ -13,6 +13,10 @@ OS
 
 RD
 
+- Reviewing (mainly optional outputs)
+- `cylc clean` - docs + improve logging
+- A couple of bugfixes
+
 HO
 
 MH
