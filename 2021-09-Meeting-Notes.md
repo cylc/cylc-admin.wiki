@@ -27,6 +27,10 @@ MH
 - Reviewing
 
 TP
+- Cylc Rose
+  - No issues against 0.3
+  - 2 Issues against 1.0
+    - [retire rose site](https://github.com/cylc/cylc-rose/issues/13) is blocked by https://github.com/cylc/cylc-flow/issues/4108
 - IHS From Platforms
   - *ready to go*
 - Documentation
