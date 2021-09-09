@@ -6,6 +6,9 @@
 
 BK
 
+- GScan improvements (performance & maintainability) and propagate states - https://github.com/cylc/cylc-ui/issues/721
+- Deltas callbacks to fix deltas applied to families - https://github.com/cylc/cylc-ui/pull/749
+
 OS
 
 - Reviewing.
