@@ -31,10 +31,16 @@ TP
   - No issues against 0.3
   - 2 Issues against 1.0
     - [retire rose site](https://github.com/cylc/cylc-rose/issues/13) is blocked by https://github.com/cylc/cylc-flow/issues/4108
-- IHS From Platforms
-  - *ready to go*
+    - [ROSE_VERSION/CYLC_VERSION](https://github.com/cylc/cylc-rose/issues/11)
+- Cylc Flow
+  - IHS From Platforms (still in review)
+  - `cylc stop --kill` bug
+  - Remove RunN if target gone
+  - Wrapper Scripts
 - Documentation
   - Platform examples
+  - Example Conda Builds
+  - Host ⇒ Platform Upgrader
 
 
 ## 8.0.0 release
