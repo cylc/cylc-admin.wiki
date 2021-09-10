@@ -101,3 +101,5 @@ Lets concentrate 100% on:
 [Open Questions](https://github.comissues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
 
 ## Next videoconference
+
+- meetings every 2 weeks from now, for those can attend
