@@ -98,8 +98,8 @@ Lets concentrate 100% on:
 
 ## AOB?
 
-[Open Questions](https://github.comissues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
+[Open Questions](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
 
 ## Next videoconference
 
-- meetings every 2 weeks from now, for those can attend
+- meetings every 2 weeks from now, for those can attend, every second one can be smaller
