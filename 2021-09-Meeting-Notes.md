@@ -23,6 +23,11 @@ RD
 - A couple of bugfixes
 
 HO
+- Optional outputs https://github.com/cylc/cylc-flow/pull/4343
+  - new approach to family triggers and output "optionality"
+  - refactored workflow timeout code (there are 3 timeouts now)
+  - ongoing management of conflicts with the integer flow label branch :nauseated_face: 
+- Some reviewing and merging
 
 MH
 - Continuing Auth work
@@ -48,7 +53,8 @@ TP
 
 ## 8.0.0 release
 
-- *In September*
+- *In September* (which is, *this month* :scream: )
+  - :tada: hashtag yesplease
 - *Next UIS release should be all the multi-user multi-server functionality*
   - another beta release with J-server
 
