@@ -60,12 +60,18 @@ TP
 
 What's still TBD?
 
+- [8.0b3 milestone](https://github.com/cylc/cylc-flow/milestone/94)
+- [8.0 milestone](https://github.com/cylc/cylc-flow/milestone/74)
+
 ## Discuss
+
+Lets concentrate 100% on:
+ - get current PRs merged
+ - hammer the system to find any problems
+ - full docs revision
 
 ## AOB?
 
-## Open Questions (any time left over)
-
-https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc
+[Open Questions](https://github.comissues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
 
 ## Next videoconference
