@@ -93,6 +93,9 @@ Lets concentrate 100% on:
  - hammer the system to find any problems
  - full docs revision
 
+- "Release candidate" - once major features are frozen (once current PRs are in)
+- UI post 1.0 can do a continuous release process to get new features in
+
 ## AOB?
 
 [Open Questions](https://github.comissues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
