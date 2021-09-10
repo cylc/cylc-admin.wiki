@@ -51,6 +51,11 @@ TP
   - Host ⇒ Platform Upgrader
 
 
+## 8.0b3 
+
+- [outstanding PRs](https://github.com/cylc/cylc-flow/pulls?q=is%3Aopen+is%3Apr+milestone%3Acylc-8.0b3)
+- [outstanding issues](https://github.com/cylc/cylc-flow/issues?q=is%3Aopen+is%3Aissue+milestone%3Acylc-8.0b3)
+
 ## 8.0.0 release
 
 - *In September* (which is, *this month* :scream: )
