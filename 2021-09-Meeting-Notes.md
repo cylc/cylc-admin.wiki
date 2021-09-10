@@ -60,10 +60,17 @@ TP
 
 What's still TBD?
 
-- [cylc-flow 8.0b3 milestone](https://github.com/cylc/cylc-flow/milestone/94)
-- [cylc-flow 8.0 milestone](https://github.com/cylc/cylc-flow/milestone/74)
-- [cylc-ui 0.6 milestone](https://github.com/cylc/cylc-ui/milestone/9)
-- [cylc-ui 1.0 milestone](https://github.com/cylc/cylc-ui/milestone/3)
+cylc-flow
+- [8.0b3 milestone](https://github.com/cylc/cylc-flow/milestone/94)
+- [8.0 milestone](https://github.com/cylc/cylc-flow/milestone/74)
+
+cylc-ui
+- [0.6 milestone](https://github.com/cylc/cylc-ui/milestone/9)
+- [1.0 milestone](https://github.com/cylc/cylc-ui/milestone/3)
+
+cylc-uiserver
+- [0.6 milestone](https://github.com/cylc/cylc-uiserver/milestone/7)
+- [1.0 milestone](https://github.com/cylc/cylc-uiserver/milestone/2)
 
 ## Discuss
 
