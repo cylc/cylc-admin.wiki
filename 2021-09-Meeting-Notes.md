@@ -9,7 +9,12 @@
 BK
 
 - GScan improvements (performance & maintainability) and propagate states - https://github.com/cylc/cylc-ui/issues/721
+  - might need Vue3 and ditch vuetify for performance
+  - punt this to 1.1 
 - Deltas callbacks to fix deltas applied to families - https://github.com/cylc/cylc-ui/pull/749
+  - good to go
+  - UIS on reload will fix the sync (start from scratch) - causes a blink in the UI (PR up to fix this)
+
 
 OS
 
@@ -20,6 +25,7 @@ RD
 
 - Reviewing (mainly optional outputs)
 - `cylc clean` - docs + improve logging
+   - PR coming
 - A couple of bugfixes
 
 HO
@@ -31,13 +37,15 @@ HO
 
 MH
 - Continuing Auth work
+  working with Jupyter Server - good to go; and the associated UI PR
+  - (and reviewing auth in general, with OS)
 - Reviewing
 
 TP
 - Cylc Rose
   - No issues against 0.3
   - 2 Issues against 1.0
-    - [retire rose site](https://github.com/cylc/cylc-rose/issues/13) is blocked by https://github.com/cylc/cylc-flow/issues/4108
+    - [retire rose site](https://github.com/cylc/cylc-rose/issues/13) is blocked by https://github.com/cylc/cylc-flow/issues/4108)
       (tagged 8.x, but the Cylc-rose pr is tagged 1.0, which is inconsistent)
     - [ROSE_VERSION/CYLC_VERSION](https://github.com/cylc/cylc-rose/issues/11)
 - Cylc Flow
