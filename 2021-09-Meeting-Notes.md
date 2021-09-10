@@ -96,6 +96,10 @@ Lets concentrate 100% on:
 - "Release candidate" - once major features are frozen (once current PRs are in)
 - UI post 1.0 can do a continuous release process to get new features in
 
+NOTE: - one more Cylc 7 release required, for cylc review compat
+
+AND: final beta release with Jup-Server, optional outputs, and distributed spawner...
+
 ## AOB?
 
 [Open Questions](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
