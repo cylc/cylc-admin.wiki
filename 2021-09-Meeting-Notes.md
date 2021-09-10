@@ -33,6 +33,7 @@ TP
   - No issues against 0.3
   - 2 Issues against 1.0
     - [retire rose site](https://github.com/cylc/cylc-rose/issues/13) is blocked by https://github.com/cylc/cylc-flow/issues/4108
+      (tagged 8.x, but the Cylc-rose pr is tagged 1.0, which is inconsistent)
     - [ROSE_VERSION/CYLC_VERSION](https://github.com/cylc/cylc-rose/issues/11)
 - Cylc Flow
   - IHS From Platforms (still in review)
