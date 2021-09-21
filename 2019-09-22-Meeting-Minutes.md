@@ -19,6 +19,10 @@ RD
 HO
 
 MH
+- Finalising auth ui-server work (mainly fixing tests and refactoring)
+- Adding tests and responding to feedback on ui disabling unauthorised buttons
+- Couple of reviews
+- Met Office related admin
 
 TP
 Done:
