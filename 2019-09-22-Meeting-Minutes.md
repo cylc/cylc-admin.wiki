@@ -16,9 +16,12 @@ HO
 MH
 
 TP
+Done:
 - Documentation
 - Holiday
 - Make booleans line continuation chars in Graph language
+Waiting:
+- Reviews of platform from platform group
 
 ## 8.0b3 
 
