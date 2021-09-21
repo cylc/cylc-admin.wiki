@@ -7,6 +7,11 @@
 
 BK
 
+- [Propagate state in GScan](https://github.com/cylc/cylc-ui/pull/736)
+- [Deltas callbacks](https://github.com/cylc/cylc-ui/pull/749)
+- Fixing [production build problem](https://github.com/cylc/cylc-ui/pull/779) found by Hilary
+- Documenting [UI Development](https://github.com/cylc/cylc-ui/wiki/Development)
+
 OS
 
 RD
