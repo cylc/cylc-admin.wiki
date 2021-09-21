@@ -17,6 +17,10 @@ OS
 RD
 
 HO
+- UM Partnership contract - can BK be replaced :sob: 
+- presenting Cylc 8 to NIWA HPC and Data Science management and teams
+- "optional outputs" merged to master
+- reviewing and testing ...
 
 MH
 - Finalising auth ui-server work (mainly fixing tests and refactoring)
