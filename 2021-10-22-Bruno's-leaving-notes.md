@@ -4,6 +4,20 @@ This is a page with a list the activities I was working when I left NIWA on 2021
 
 This page is being updated from the day it was first created (2021 10 05) until my last day.
 
+## General development tips
+
+I prefer to use an IDE. You might be able to use a text editor (e.g. `vim`), or a more robust solution like VSCode or Atom. You can get pretty close to what an IDE offers with `vim` or VSCode by using plug-ins.
+
+The problem is that, at least for JavaScript and TypeScript development, you might find articles with fixes for issues (e.g. wrong code highlight, or debugger showing wrong lines) that only work for an IDE. The most famous web IDE is, IMHO, WebStorm. Followed by VScode + plug-ins and some custom configuration for debugging.
+
+Also, even though I prefer Eclipse, I tried to use whatever IDE the team was using. So if others are familiar with VSCode, it might be better to use that, rather than using WebStorm. Eclipse works too, with the WDT extension, but I found it slower than WebStorm, and the Webpack integration was really lacking. Although debugging worked fine.
+
+From my past experience with Cylc UI:
+
+- 1 big build problem every 6 months (or twice a year), due to libraries being updated like Vuetify that broke our build, or due to a new version of Yarn, etc.
+- 1 UIS issue every 2 months or so; I feel like I would be bothering David Sutherland and others every other month, due to some functionality of the UIS that was not thoroughly tested yet, or that was new and needed some further work. This is normal and expected, but the issue is that the UI developer might have to debug and troubleshoot the UI first, making sure the issue is not in our code base or in Vue or with some library. These issues normally take between 1 and 7 days to get sorted out, and there is normally some pair-work with the UIS devs (a great opportunity to learn!)
+- 1 library/issue every 6 months due to a missing update of a transitive dependency; e.g. a new version of `sass` is out, but break because it needs `vue-cli` to update too.
+
 ## Vue 3
 
 I kept track of Vue 3 since it was first announced (when they threatened to drop the HTML-style templates). From what I gathered so far, we should be able to keep our single-page-components (i.e. a `.vue` file with `<template>`, `<script>`, `<style>`). There are, however, some changes that we will need to make regarding things like `v-model` and other code that is deprecated or that is not supported now.
@@ -43,6 +57,22 @@ For that, we can either restart the GraphQL subscription or change the Tree View
 There are definitely a lot that needs to be done (or fixed) in Cylc UI. If you find anything broken, it will be 99.99% likely that it is directly my fault (and another 0.01% that it is indirectly my fault). Feel free to modify the source code, undo things that I started or decided. Don't be afraid to change or experiment new things, no hard feelings :slightly_smiling_face: 
 
 I used WebStorm for development, as it has good integration with WebPack and Vue. I did not need to configure anything besides the normal things like location of webpack configuration (in `node_modules`, search for `vue-cli-services`…) and even supports debugging. If you want to debug Cylc UI, you will find more about it [here](https://github.com/cylc/cylc-admin/wiki/Debugging-and-Profiling-Cylc-8).
+
+Finally, avoid adding too many dependencies. Really think well before adding a dependency, no matter how small it is. Check if Vue, Lodash, Vuetify, etc, already not provide it. At the moment of writing, we have 88 libraries (dev and build):
+
+```bash
+kinow@ranma:~/Development/python/workspace/cylc-ui$ yarn info --name-only | wc -l
+88
+```
+
+And 1890 in total including transitive dependencies:
+
+```bash
+kinow@ranma:~/Development/python/workspace/cylc-ui$ yarn info --name-only --recursive | wc -l
+1890
+```
+
+If you compare that with Cylc UIS (135) and with Cylc Flow (83) that might show you why dependencies are a big deal in the UI. There have been multiple issues (performance, regressions, browser compatibility, security, etc) in the past due to dependency hell in JS, so take care :dizzy_face: :dizzy: 
 
 And if you ever need anything, ping me on Twitter or GitHub (`kinow`).
 
