@@ -44,6 +44,15 @@ And that indeed fixed my issue, however, I had to modify a setting that could af
 
 ## Tree
 
+The Tree component and view were the one that received more attention, as they were included in the initial versions of the UI.
+
+However, there are still things pending, that are logged in issues, but will include them here anyway:
+
+- If you look at the Design issue, https://github.com/cylc/cylc-ui/issues/87, there are still a few parts of layout & functionality missing.
+- The filters work well, but it could be improved how you pass filters to certain components. `GScan` and `Tree` both have to specify computed variables for filtering. It would be nicer if we could pass props (like functions?) instead, reducing the code in the caller code.
+- It would be great to create a Tree component not only from a GraphQL initial data burst, but also from the existing data in the Vuex store. See the section below about the Table.
+- In the past we tried flattening the tree, and using a virtual scroller. That almost worked. At the moment we have recursion, which doesn't play well with Vue's reactivity and DOM/VDOM (reflow, and also preventing some elements from being updated). However, in theory, we should be able to construct a flat tree, and then just add elements in the sorted position. That would be a **huge** performance improvement.
+
 ## Table
 
 The Table View is inspired by the Cylc 7 view with the same name. I recommend taking a look at the Cylc 7 Table View before jumping into the issue, if not already familiar with the view.
