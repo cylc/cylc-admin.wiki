@@ -34,6 +34,12 @@ Apparently it's a known issue, and with no workarounds. You basically duplicate 
 
 Maybe there is some way to tell Vuepress “use the existing configuration or else…”, but I haven't found such solution. I closed the pull request, and the changes are stashed in this branch, should another developer would like to restart the work: https://github.com/cylc/cylc-ui/tree/vuepress
 
+## Debugging unit tests
+
+This is a short note, but that may help others trying to debug unit tests. In WebStorm I couldn't get the debugger to work for a long time. Then after searching over StackOverflow and Vue.js forums, I found someone saying s/he fixed it by changing how sourcemaps were generated.
+
+And that indeed fixed my issue, however, I had to modify a setting that could affect other parts of the build (namely coverage). I left a note where you need to change it, but if someone ever finds a definitive solution, that doesn't require us to manually edit and save that file before running the unit tests with the debugger, please let me know: https://github.com/cylc/cylc-ui/blob/dfb7d291f8379358644f6d84d5de88696cf339ce/vue.config.js#L78-L80
+
 ## GScan
 
 ## Tree
