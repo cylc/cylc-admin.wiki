@@ -20,6 +20,18 @@ At the time of writing, the main blocker for Cylc UI to be upgraded to Vue 3 is 
 
 ## Table
 
+The Table View is inspired by the Cylc 7 view with the same name. I recommend taking a look at the Cylc 7 Table View before jumping into the issue, if not already familiar with the view.
+
+In Cylc 8, Giuliano Serrao contributed the Table View HTML layout in his pull request: https://github.com/cylc/cylc-ui/pull/672
+
+The pull request is still under review not due to layout issues. When Giuliano finished his work, it was going to be the second view added to the Workflow view (where we have tabs).
+
+After that view was added, it highlighted some structural problems we had in how we handled views and GraphQL subscriptions. We fixed most of these issues, and starter reviewing it again.
+
+This time, the review failed due to missing features from the Cylc 7, like sorting, or choosing which fields are displayed in the table. As well as a missing Views & GraphQL subscription issue: when you add a second view, that re-uses an existing GraphQL subscription, the view doesn't receive an initial data burst.
+
+For that, we can either restart the GraphQL subscription or change the Tree View and Table View to be able to be created using the existing data from the Vuex store.
+
 ## Notes to the next UI developers
 
 There are definitely a lot that needs to be done (or fixed) in Cylc UI. If you find anything broken, it will be 99.99% likely that it is directly my fault (and another 0.01% that it is indirectly my fault). Feel free to modify the source code, undo things that I started or decided. Don't be afraid to change or experiment new things, no hard feelings :slightly_smiling_face: 
