@@ -42,9 +42,22 @@ And that indeed fixed my issue, however, I had to modify a setting that could af
 
 ## GScan
 
+The `GScan` component is an entry of a Vuetify `VList`. This list is a child of the `Drawer` component that came with the Creative Tim design we used for bootstrapping the UI.
+
+If you look at the Design issue, https://github.com/cylc/cylc-ui/issues/87, you will see that there are still some parts missing in `GScan`, like the location of filters, and the toolbar for `GScan`.
+
+Also, initially we had a very simple flat `GScan` component. But with workflows supporting hierarchical names such as `research/lab/workflowA/run1`, we started moving hierarchy into `GScan`. At the moment of writing, `GScan` is using a `computed` property to create the hierarchy, which is not really efficient.
+
+In this pull request, https://github.com/cylc/cylc-ui/pull/736, we have two features being added:
+
+1. use an approach similar to the Tree component, building a lookup for easy access, and a hierarchical tree;
+2. propagate states in the tree (latest task states)
+
+The first feature, the hierarchical tree and updates from deltas is done and working. The second, however, is not performing well enough. This is where I will focus for the next two weeks.
+
 ## Tree
 
-The Tree component and view were the one that received more attention, as they were included in the initial versions of the UI.
+The `Tree` component and view were the one that received more attention, as they were included in the initial versions of the UI.
 
 However, there are still things pending, that are logged in issues, but will include them here anyway:
 
