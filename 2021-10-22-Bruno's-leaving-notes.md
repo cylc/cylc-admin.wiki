@@ -14,6 +14,12 @@ At the time of writing, the main blocker for Cylc UI to be upgraded to Vue 3 is 
 
 ## Vuepress
 
+I created the Vuepress pull request (now closed) to create a developer-oriented documentation. Setting it up was a bit challenging. Then, after it was working, adding the first components like `Job` and `Task` showed that we had other issues, like having to define what is transpiled for Vuepress (even though we are already doing that for Vue Cli and Babel), and having to further configure Vuepress to mimic what we already have in Cylc UI configuration.
+
+Apparently it's a known issue, and with no workarounds. You basically duplicate your configuration. If you have a very small application, that shouldn't be a problem. But if you have a more complex application, or if you use a complex library (e.g. Vuetify) it can get tricky to stay up to date to all the changes that you need to keep in sync in your application and in Vuepress.
+
+Maybe there is some way to tell Vuepress “use the existing configuration or else…”, but I haven't found such solution. I closed the pull request, and the changes are stashed in this branch, should another developer would like to restart the work: https://github.com/cylc/cylc-ui/tree/vuepress
+
 ## GScan
 
 ## Tree
