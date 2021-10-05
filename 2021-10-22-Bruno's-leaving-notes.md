@@ -22,4 +22,10 @@ At the time of writing, the main blocker for Cylc UI to be upgraded to Vue 3 is 
 
 ## Notes to the next UI developers
 
+There are definitely a lot that needs to be done (or fixed) in Cylc UI. If you find anything broken, it will be 99.99% likely that it is directly my fault (and another 0.01% that it is indirectly my fault). Feel free to modify the source code, undo things that I started or decided. Don't be afraid to change or experiment new things, no hard feelings :slightly_smiling_face: 
 
+I used WebStorm for development, as it has good integration with WebPack and Vue. I did not need to configure anything besides the normal things like location of webpack configuration (in `node_modules`, search for `vue-cli-services`…) and even supports debugging. If you want to debug Cylc UI, you will find more about it [here](https://github.com/cylc/cylc-admin/wiki/Debugging-and-Profiling-Cylc-8).
+
+And if you ever need anything, ping me on Twitter or GitHub (`kinow`).
+
+Thanks for all the :fish: :vulcan_salute: 
