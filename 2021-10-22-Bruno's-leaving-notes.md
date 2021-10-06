@@ -86,6 +86,8 @@ There are definitely a lot that needs to be done (or fixed) in Cylc UI. If you f
 
 I used WebStorm for development, as it has good integration with WebPack and Vue. I did not need to configure anything besides the normal things like location of webpack configuration (in `node_modules`, search for `vue-cli-services`…) and even supports debugging. If you want to debug Cylc UI, you will find more about it [here](https://github.com/cylc/cylc-admin/wiki/Debugging-and-Profiling-Cylc-8).
 
+While there are certain layers in the project, it is really easy to accidentally bypass these layers, mixing things like a GraphQL subscription with Vue template, or a Cylc UI View with a Vuex store action. To avoid mistakes like this, that lead to maintenance issues in the future, I thought about making the project a monorepo with multiple packages/modules, https://github.com/cylc/cylc-ui/issues/412. Feel free to explore this idea if you would like, or perhaps try something different. My idea was to have a module for the Tree View, one for the Table View, one for GraphQL Workflow Service, maybe some common module, and so it goes.
+
 Finally, avoid adding too many dependencies. Really think well before adding a dependency, no matter how small it is. Check if Vue, Lodash, Vuetify, etc, already not provide it. At the moment of writing, we have 88 libraries (dev and build):
 
 ```bash
