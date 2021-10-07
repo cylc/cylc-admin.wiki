@@ -1,3 +1,8 @@
+**Apologies**
+
+Mel Hall, David Sutherland
+
+
 **Sites**
 
 - any new Cylc 8 issues?
@@ -16,6 +21,15 @@ HO
 MH
 
 TP
+Done
+- **Platforms from Platform groups now in!**
+- Prevent recursive installation
+- Polling bug
+- Assorted bugfixes/documentation/reviewing
+Priorities
+- Reviewing as asked
+- Closing my own PRS
+- Add checks to Rose 1 to prevent it damaging installed Cylc workflows
 
 ## TODO
 
