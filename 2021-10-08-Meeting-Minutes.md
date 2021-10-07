@@ -12,6 +12,15 @@ Mel Hall, David Sutherland
 
 BK
 
+- Triaging issues & writing docs
+  * https://github.com/cylc/cylc-ui/wiki/Architecture
+  * https://github.com/cylc/cylc-ui/wiki/Development
+  * https://github.com/cylc/cylc-admin/wiki/2021-10-22-Bruno's-leaving-notes
+- Fix for "Wrong status in Toolbar" - https://github.com/cylc/cylc-ui/pull/795
+- Fix for "UI reporting delta not in the lookup" - https://github.com/cylc/cylc-ui/pull/749
+- Created issues in each conda-forge repo to remind others to update maintainers list in the next release
+- Assigned Hilary admin role in each Element chat I am listed as admin (I cannot demote my own user, someone will have to change it)
+
 OS
 
 RD
