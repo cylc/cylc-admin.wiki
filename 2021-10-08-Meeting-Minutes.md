@@ -15,6 +15,9 @@ BK
 OS
 
 RD
+- [Allow implicit tasks in Cylc 7 back-compat mode](https://github.com/cylc/cylc-flow/pull/4446)
+- [`cylc clean` improvements/fixes](https://github.com/cylc/cylc-flow/pull/4440)
+- A bunch of small stuff
 
 HO
 
