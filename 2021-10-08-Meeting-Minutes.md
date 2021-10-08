@@ -29,6 +29,10 @@ RD
 - A bunch of small stuff
 
 HO
+- (various reviews)
+- (4 days leave)
+- finished off *integer flow labels* and fixes related to *triggering tasks beyond the scheduler window*
+- discussions with NIWA and UM Partnership management on backfilling Bruno's position
 
 MH
 
@@ -70,6 +74,8 @@ cylc-uiserver
 ## Priorities
 
 ## AOB?
+
+- HO: **demote `preparing` from task state to badged `waiting`?**
 
 [Open Questions](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
 
