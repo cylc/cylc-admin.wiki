@@ -1,6 +1,6 @@
 **Apologies**
 
-Mel Hall, David Sutherland, (DM 30 mins late)
+David Sutherland, (DM & MH 30 mins late)
 
 
 **Sites**
@@ -38,6 +38,9 @@ HO
 - discussions with NIWA and UM Partnership management on backfilling Bruno's position
 
 MH
+- Reviewing
+- Finishing Auth Documentation
+- Responding to review comments.
 
 TP
 Done
