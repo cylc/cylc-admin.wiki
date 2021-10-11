@@ -77,7 +77,16 @@ cylc-uiserver
 - [1.0 milestone](https://github.com/cylc/cylc-uiserver/milestone/2)
 
 
-## Priorities
+## Meeting Notes
+
+- beta-3 release: let's get authorization merged
+- mutations bug on start-up (mutations menu does not appear) - problem with XSRF token, see the Issue, BK to look
+- UIS memory leak? middleware objects get created but never destroyed.Are we using Graphene middleware properly? One middleware object per request, so less of a problem now that we have persistent subscriptions, but still needs fixing (still have auth requests etc.). OS: may be able to reuse the same object each time.
+- BK: will post reminders for others to take over pypi and conda admin before he leaves
+- Vuetify is blocking migration to Vue 3, which would allow us to drop vuex, for simpler code and better reactivity. Vuetify itself to be updated for Vue3 but has been delayed, now ETA Q1 2022. 
+- OS and BK: need to complete the job of purely datastore-driven views (currently still need initial burst deltas for constructing the view)
+- gscan performance is an issue with many workflows running - frequent updates all of which cause DOM reflow.  This is worse on the "propagate states" work but performance not great on master either. BK: can we have the UIS construct the tree and send the result to the UI?
+- HO: will meet with new guy AC early next week
 
 ## AOB?
 
