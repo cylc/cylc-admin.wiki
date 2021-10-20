@@ -18,6 +18,9 @@ HO
 
 MH
 - Authorization follow-up questions to discuss
+- Reviewing
+- UI Familiarisation
+- Auth docs
 
 TP
 **Done**
