@@ -13,6 +13,9 @@
 OS
 
 RD
+- [Sinking my teeth into UI development](https://github.com/cylc/cylc-ui/pull/810)
+- [Reduced cylc-flow `_remote_background...` test flakiness](https://github.com/cylc/cylc-flow/pull/4465)
+- [Disallow implicit tasks in Cylc 7 back-compat mode when `rose-suite.conf` present](https://github.com/cylc/cylc-flow/pull/4460)
 
 HO
 
