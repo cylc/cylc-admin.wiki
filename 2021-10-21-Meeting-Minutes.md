@@ -1,0 +1,66 @@
+**Apologies**
+
+- (BK)
+
+**Sites**
+
+- any new Cylc 8 issues?
+
+**Main topics**
+
+First cylc-ui issues for AC?
+- A couple of easier reviews and changes?
+- Tableview + finish datastore-driven view framework
+
+- Reminder of BK's final docs and notes:
+  * https://github.com/cylc/cylc-ui/wiki/Architecture
+  * https://github.com/cylc/cylc-ui/wiki/Development
+  * https://github.com/cylc/cylc-admin/wiki/2021-10-22-Bruno's-leaving-notes
+
+**Quick summaries of what we've each been working on, main issues and problems, etc.**
+
+OS
+
+RD
+
+HO
+
+MH
+- Authorization follow-up questions to discuss
+
+TP
+
+## TODO
+
+cylc-flow
+- [8.0b3 open issues](https://github.com/cylc/cylc-flow/issues?q=is%3Aopen+is%3Aissue+milestone%3Acylc-8.0b3)
+- [8.0rc1 open issues](https://github.com/cylc/cylc-flow/issues?q=is%3Aopen+is%3Aissue+milestone%3Acylc-8.0rc1)
+- [8.0 open issues](https://github.com/cylc/cylc-flow/issues?q=is%3Aopen+is%3Aissue+milestone%3Acylc-8.0)
+
+- final beta release with Jupyter Server, optional outputs, and distributed spawner...
+- "Release candidate 1" - once major features are frozen (once current PRs are in)
+
+cylc-ui
+- [0.6 milestone](https://github.com/cylc/cylc-ui/milestone/9)
+- [1.0 milestone](https://github.com/cylc/cylc-ui/milestone/3)
+
+- UI post 1.0 can do a continuous release process to get new features in
+
+cylc-uiserver
+- *Next UIS release should be all the multi-user multi-server functionality*
+  - another beta release with J-server
+
+- [0.6 milestone](https://github.com/cylc/cylc-uiserver/milestone/7)
+- [1.0 milestone](https://github.com/cylc/cylc-uiserver/milestone/2)
+
+
+## Meeting Notes
+
+- 
+
+## AOB?
+
+
+[Open Questions](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
+
+## Next videoconference
