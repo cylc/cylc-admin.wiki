@@ -13,9 +13,6 @@
 OS
 
 RD
-- [Sinking my teeth into UI development](https://github.com/cylc/cylc-ui/pull/810)
-- [Reduced cylc-flow `_remote_background...` test flakiness](https://github.com/cylc/cylc-flow/pull/4465)
-- [Disallow implicit tasks in Cylc 7 back-compat mode when `rose-suite.conf` present](https://github.com/cylc/cylc-flow/pull/4460)
 
 HO
 
@@ -23,8 +20,16 @@ MH
 - Authorization follow-up questions to discuss
 
 TP
-- 
+**Done**
+- CYLC_W_NAME => CYLC_W_ID [and lots of follow up]
+- 2 Small UI changes (mostly training)
+- Assorted documentation & small fixes
 
+**In progress**
+- Differentiate between Cylc config not set and config not a config.
+- Avoid recursive installation
+- Stop Rose 2019.x fiddling with Cylc 8 installs.
+- Cylc 8 timezone default == UTC
 
 ## TODO
 
