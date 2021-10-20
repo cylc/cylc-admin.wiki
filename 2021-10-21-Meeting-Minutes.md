@@ -6,16 +6,7 @@
 
 - any new Cylc 8 issues?
 
-**Main topics**
 
-First cylc-ui issues for AC?
-- A couple of easier reviews and changes?
-- Tableview + finish datastore-driven view framework
-
-- Reminder of BK's final docs and notes:
-  * https://github.com/cylc/cylc-ui/wiki/Architecture
-  * https://github.com/cylc/cylc-ui/wiki/Development
-  * https://github.com/cylc/cylc-admin/wiki/2021-10-22-Bruno's-leaving-notes
 
 **Quick summaries of what we've each been working on, main issues and problems, etc.**
 
@@ -54,13 +45,22 @@ cylc-uiserver
 - [1.0 milestone](https://github.com/cylc/cylc-uiserver/milestone/2)
 
 
-## Meeting Notes
-
-- 
 
 ## AOB?
 
+New team member AC has been indoctrinated by BK. First cylc-ui issues to start on?
+- A few of easier reviews and changes?
+- Tableview + finish datastore-driven view framework
+
+Reminder of BK's final docs and notes:
+  * https://github.com/cylc/cylc-ui/wiki/Architecture
+  * https://github.com/cylc/cylc-ui/wiki/Development
+  * https://github.com/cylc/cylc-admin/wiki/2021-10-22-Bruno's-leaving-notes
 
 [Open Questions](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
 
 ## Next videoconference
+
+## Meeting Notes
+
+
