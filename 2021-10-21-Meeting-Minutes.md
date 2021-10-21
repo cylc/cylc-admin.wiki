@@ -4,13 +4,13 @@
 
 **Sites**
 
-- any new Cylc 8 issues?
-
-
+Any new Cylc 8 issues?
+- no
 
 **Quick summaries of what we've each been working on, main issues and problems, etc.**
 
 OS
+- reviewing!
 
 RD
 - [Sinking my teeth into UI development](https://github.com/cylc/cylc-ui/pull/810)
@@ -41,6 +41,12 @@ TP
 - Stop Rose 2019.x fiddling with Cylc 8 installs.
 - Cylc 8 timezone default == UTC
 
+DS
+- upgraded graphql-ws in the UIS: `-160/+16` code lines :+1: 
+- understands the delta processing bug and has a fix in the works
+  - will need quick reviewing once the PR is up
+
+
 ## TODO
 
 cylc-flow
@@ -64,8 +70,6 @@ cylc-uiserver
 - [0.6 milestone](https://github.com/cylc/cylc-uiserver/milestone/7)
 - [1.0 milestone](https://github.com/cylc/cylc-uiserver/milestone/2)
 
-
-
 ## AOB?
 
 New team member AC has been indoctrinated by BK. First cylc-ui issues to start on?
@@ -81,6 +85,25 @@ Reminder of BK's final docs and notes:
 
 ## Next videoconference
 
+~ 2 weeks, day time NZ?
+
 ## Meeting Notes
+
+- HO: UIS spawning by hub requires J-Hub "admin user" status, or target UIS running already
+  - upcoming changes in J-Hub and J-server may help us address this without modifying the hub code
+  - try a custom hub service (that can be permitted to do just what we need)?
+  - *not a super high priority right now* because single-user use is now much easier
+
+- MH working on the xsrf issue, then authorization config validation
+
+- beta-3 release by end of next week if possible. Needed:
+  - DS delta processing fix
+  - MH cylc-ui PR for greying out unauthorized operations
+  - MH to look at the mutations not loaded issue too
+  - (all cylc-ui 0.6.0 issues if should be done)
+
+- but note many of us are taking leave during this time: NZ 4-day weekend, most UK people taking several days to a week off
+
+
 
 
