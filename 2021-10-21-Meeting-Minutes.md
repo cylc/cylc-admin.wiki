@@ -15,6 +15,10 @@ OS
 RD
 
 HO
+- lots of PR reviewing and merging
+- investigating cross-user hub 
+- UMP contract (truncated "tranche 3" + "tranche 4")
+- lining up the BK -> AC handover 
 
 MH
 - Authorization follow-up questions to discuss
