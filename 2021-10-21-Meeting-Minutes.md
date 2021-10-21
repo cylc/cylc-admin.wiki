@@ -85,7 +85,8 @@ Reminder of BK's final docs and notes:
 
 ## Next videoconference
 
-~ 2 weeks, day time NZ?
+- ~2 weeks, day time NZ?
+- let's go back to Element VC, not Teams (we are an open source project :-) 
 
 ## Meeting Notes
 
@@ -93,6 +94,7 @@ Reminder of BK's final docs and notes:
   - upcoming changes in J-Hub and J-server may help us address this without modifying the hub code
   - try a custom hub service (that can be permitted to do just what we need)?
   - *not a super high priority right now* because single-user use is now much easier
+  - worth posting a question to the JupyterX forum?
 
 - MH working on the xsrf issue, then authorization config validation
 
