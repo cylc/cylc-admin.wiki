@@ -5,8 +5,6 @@
 
 **Quick summaries of what we've each been working on, main issues and problems, etc.**
 
-BK
-
 OS
 
 RD
