@@ -26,7 +26,9 @@
 Questions: 
 - Scrap configurability of comms timeout? https://github.com/cylc/cylc-flow/issues/4112,
 - Are we happy for other users' ui-servers, available in pulldown menu in UI, to be configurable? https://github.com/cylc/cylc-uiserver/issues/273
+
 ### AC
+- multiples views driven by the UI shared datastore alone
 
 ### TP
 
@@ -44,7 +46,6 @@ cylc-ui
 
 cylc-uiserver
 - [1.0 milestone](https://github.com/cylc/cylc-uiserver/milestone/2)
-
 
 ## Priorities
 
