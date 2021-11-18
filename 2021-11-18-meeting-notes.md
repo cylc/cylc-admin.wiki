@@ -21,9 +21,10 @@
  [cylc-flow#4522](https://github.com/cylc/cylc-flow/pull/4522) and [cylc-uiserver#288](https://github.com/cylc/cylc-uiserver/pull/288)
 - Removing suite.rc/flow.cylc symlink [cylc-flow#4506](https://github.com/cylc/cylc-flow/pull/4506).
 - Reviewing
-- Questions: 
- Scrap configurability of comms timeout? https://github.com/cylc/cylc-flow/issues/4112,
- Are we happy for other users ui-servers, available in pulldown menu in UI, to be configurable? https://github.com/cylc/cylc-uiserver/issues/273
+
+Questions: 
+- Scrap configurability of comms timeout? https://github.com/cylc/cylc-flow/issues/4112,
+- Are we happy for other users' ui-servers, available in pulldown menu in UI, to be configurable? https://github.com/cylc/cylc-uiserver/issues/273
 ### AC
 
 ### TP
