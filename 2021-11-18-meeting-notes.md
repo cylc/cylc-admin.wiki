@@ -46,6 +46,8 @@ Questions:
 - Fixed UIS bug for Dave and min weird groups config (probably a common issue here)
 - Review of Config Spec internal docs - painful, but less painful than I feared.
 - Messy CYLC_WORKFLOW_NAME/ID follow up 😞 
+#### Questions
+Can we review where we are at with the wrapper script changes?
 
 ### DS
 
