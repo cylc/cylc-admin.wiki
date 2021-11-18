@@ -71,6 +71,10 @@ cylc-uiserver
 
 ## Priorities
 
+## Open RC1 Questions
+
+https://github.com/cylc/cylc-flow/issues?q=is%3Aissue+is%3Aopen+label%3Aquestion+milestone%3Acylc-8.0rc1
+
 ## AOB?
 
 [Open Questions](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+label%3Aquestion+org%3Acylc)
