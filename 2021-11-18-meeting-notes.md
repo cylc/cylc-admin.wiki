@@ -9,6 +9,9 @@
 
 ### OS
 
+- 8.0b3 release
+- Rose Python CLI: Bash -> Python
+
 ### RD
 
 - Updating/fixing GH Actions release process
