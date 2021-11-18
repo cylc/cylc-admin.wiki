@@ -37,6 +37,15 @@ Questions:
 - multiples views driven by the UI shared datastore alone
 
 ### TP
+#### Still in progress
+- Reviewing Oliver's Rose CLI → Python change.
+- No recursive install - waiting on Ronnie's finessing
+- Only Run Cylc Rose once - nearly done
+- [Cylc 7 Bug](https://github.com/cylc/cylc-flow/pull/4518)
+#### Done
+- Fixed UIS bug for Dave and min weird groups config (probably a common issue here)
+- Review of Config Spec internal docs - painful, but less painful than I feared.
+- Messy CYLC_WORKFLOW_NAME/ID follow up 😞 
 
 ### DS
 
