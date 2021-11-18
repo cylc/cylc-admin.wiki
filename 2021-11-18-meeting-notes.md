@@ -1,7 +1,9 @@
-## Sites
+## Any important new issues?
 
-- any shocking new Cylc 8 issues?
-
+- Cylc 8?
+- Do we need another Cylc 7 bug fix release?:
+  - https://github.com/cylc/cylc-flow/pull/4518
+  - https://github.com/cylc/cylc-flow/pull/4516
 
 ## Quick summaries of what we've each been working on, main issues and problems, etc.
 
