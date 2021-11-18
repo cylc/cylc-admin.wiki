@@ -15,6 +15,7 @@
   - Question: [cylc-flow#4523](https://github.com/cylc/cylc-flow/issues/4523)
 
 ### HO
+- marathon doc upgrade for Cylc 8
 
 ### MH
 - Getting the user who executes the command in the UI logged in the workflow log
