@@ -15,7 +15,11 @@
   - Question: [cylc-flow#4523](https://github.com/cylc/cylc-flow/issues/4523)
 
 ### HO
-- marathon doc upgrade for Cylc 8
+- mostly: marathon doc upgrade for Cylc 8
+
+Questions:
+- aborting a retry sequence in Cylc 8, without ``cylc reset``
+- (SoD with cycle offset errors in the graph?)
 
 ### MH
 - Getting the user who executes the command in the UI logged in the workflow log
