@@ -42,6 +42,8 @@ Questions:
 
 ## TODO
 
+**8.0b3 release**
+
 cylc-flow
 - [8.0rc1 open issues](https://github.com/cylc/cylc-flow/issues?q=is%3Aopen+milestone%3Acylc-8.0rc1)
 - [8.0 open issues](https://github.com/cylc/cylc-flow/issues?q=is%3Aopen+milestone%3Acylc-8.0)
