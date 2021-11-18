@@ -17,7 +17,10 @@
 ### HO
 
 ### MH
-
+- Getting the user who executes the command in the UI logged in the workflow log
+ [cylc-flow#4522](https://github.com/cylc/cylc-flow/pull/4522) and [cylc-uiserver#288](https://github.com/cylc/cylc-uiserver/pull/288)
+- Removing suite.rc/flow.cylc symlink [cylc-flow#4506](https://github.com/cylc/cylc-flow/pull/4506).
+- Reviewing
 ### AC
 
 ### TP
