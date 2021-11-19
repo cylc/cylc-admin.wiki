@@ -47,6 +47,7 @@ Questions:
 
 ### AC
 - multiples views driven by the UI shared datastore alone
+- *tableview PR: let's get is merged now; further improvements as follow-up*
 
 ### TP
 #### Still in progress
